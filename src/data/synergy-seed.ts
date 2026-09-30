@@ -2,7 +2,7 @@
 // Re-run with:  node scripts/build-synergy-seed.mjs
 //
 // Source: ../../estrategia/synergy/guias/*.md
-// Generated: 2026-07-13
+// Generated: 2026-09-30
 
 export type SynergySeedActivity = {
   code: string;
@@ -41,7 +41,7 @@ export const SYNERGY_SEED: SynergySeedActivity[] = [
 
 **Família:** 🏢 Hive
 **Duração:** meio-dia (2-3h de círculo + intervalo)
-**Participantes:** 6–16 (mais que isto perde intimidade)
+**Participantes:** 6-16 (mais que isto perde intimidade)
 **Local:** espaço fechado, cadeiras em círculo, sem mesa central (Leiria centro, sala de reuniões da empresa, quinta parceira)
 **Estação:** todo o ano
 **Público-alvo:** equipas com tensão latente, novas equipas formadas, C-level, restart pós-crise
@@ -56,7 +56,7 @@ Cadeiras em círculo. Não há mesa. Facilitador introduz "regras da roda": só 
 
 De leve para profundo:
 1. "Que animal escolherias para ser durante 24h e porquê?"
-2. "Uma coisa que aprendeste este ano — profissional ou pessoal — e que gostavas de partilhar"
+2. "Uma coisa que aprendeste este ano - profissional ou pessoal - e que gostavas de partilhar"
 3. "Qual foi o momento nesta equipa em que te sentiste mais orgulhoso?"
 4. "Qual é a coisa que se tu não estivesses aqui, os outros iam perder?"
 5. "Se a equipa fosse um clima, que clima seria hoje? E que clima gostavas que fosse daqui a 3 meses?"
@@ -69,7 +69,7 @@ De leve para profundo:
 | Cartões de reserva com perguntas | Set | ✅ |
 | Timer discreto (facilitador) | 1 | ✅ |
 | Bloco + caneta para cada pessoa (opcional) | 1 por pax | Consumível |
-| Chá / água (não café — muda energia) | Suficiente | Consumível |
+| Chá / água (não café - muda energia) | Suficiente | Consumível |
 
 **Custo material** ≈ 30€. Actividade baratíssima a produzir.
 
@@ -85,24 +85,24 @@ De leve para profundo:
 | Ronda 5 (uma palavra final) | 15 min | Fecha simbolicamente | Sintetiza |
 | Fecho + convívio | 20 min | Convida a levar aprendizado | Conversa livre |
 
-## Facilitador — checklist
+## Facilitador - checklist
 - [ ] **CRÍTICO:** ser neutral. Zero interpretação em tempo real, zero julgamento.
 - [ ] Ter 8-10 perguntas de reserva por nível
-- [ ] Ler a energia da sala — subir profundidade só se equipa está confortável
+- [ ] Ler a energia da sala - subir profundidade só se equipa está confortável
 - [ ] Nunca deixar 2 pessoas conversarem entre si (é círculo, não diálogo)
 - [ ] Segurar silêncios (aos 20 seg. começam a falar coisas verdadeiras)
 - [ ] Ter almofadas ou tecido no meio (símbolo visual de espaço partilhado)
 - [ ] Preparar espaço sem distracções (portátil desligado, telemóveis fora)
 
 ## Brief para o cliente
-- **O que vive:** "Vão sentar-se em círculo durante 2h e conversar de forma diferente do habitual. Sem projector, sem PowerPoint, sem chat. O que sai daqui não se explica — vive-se."
+- **O que vive:** "Vão sentar-se em círculo durante 2h e conversar de forma diferente do habitual. Sem projector, sem PowerPoint, sem chat. O que sai daqui não se explica - vive-se."
 - **O que traz:** disposição para ser genuíno, telemóvel fora, roupa confortável
 - **O que levam:** insights internos + resumo escrito do facilitador (2 páginas, tema por tema, sem citação directa)
 
 ## Follow-up
 - Resumo (2 páginas) do facilitador com **temas emergentes**, não citações
 - **Nunca partilhar quem disse o quê.** A confidencialidade é 90% do valor.
-- Convite opcional para 3 meses depois — nova ronda
+- Convite opcional para 3 meses depois - nova ronda
 
 ## Riscos & mitigação
 
@@ -112,7 +112,7 @@ De leve para profundo:
 | Silêncio embaraçoso | Facilitador segura 20 seg antes de intervir |
 | Alguém chora | Facilitador acolhe, valida, respira, continua |
 | Conflito aberto irrompe | Redirecionar para conversa 1-1 pós-círculo |
-| Confidencialidade quebrada depois | Regras claras no início — nunca fora do círculo |
+| Confidencialidade quebrada depois | Regras claras no início - nunca fora do círculo |
 
 ## Adaptações
 
@@ -123,13 +123,13 @@ De leve para profundo:
 - **Digital / distribuído:** versão Zoom com regras estritas (câmara sempre on)
 
 ## Notas de custos
-Preço-alvo: **~30-35€/pax**. Actividade baixo custo, alto impacto — óptima entrada comercial.
+Preço-alvo: **~30-35€/pax**. Actividade baixo custo, alto impacto - óptima entrada comercial.
 `,
   },
   {
-    code: `hive-02-corporate-roleplay`,
-    name: `🎬 Corporate Roleplay`,
-    tagline: `A equipa vive cenas reais de trabalho — negociação difícil, dar feedback difícil, gerir conflito — em modo teatro estruturado. Aprendem fazendo, não ouvindo.`,
+    code: `hive-02-sala-de-ensaio`,
+    name: `🎬 Sala de Ensaio`,
+    tagline: `A equipa vive cenas reais de trabalho (feedback difícil, negociação, dar más notícias) em modo teatro estruturado. Aprendem fazendo, não ouvindo. Antigo "Corporate Roleplay", renomeado em Out 2026 para deixar de soar a exercício obrigatório de RH.`,
     family: "hive",
     durationLabel: `meio-dia a dia inteiro (3-6h)`,
     paxMin: 8,
@@ -140,30 +140,30 @@ Preço-alvo: **~30-35€/pax**. Actividade baixo custo, alto impacto — óptima
     priceTargetMax: 40,
     targetAudience: `equipas comerciais, vendas, gestão de conflito, gestão de projecto, RH`,
     sortOrder: 2,
-    body: `# 🎬 Corporate Roleplay
-> A equipa vive cenas reais de trabalho — negociação difícil, dar feedback difícil, gerir conflito — em modo teatro estruturado. Aprendem fazendo, não ouvindo.
+    body: `# 🎬 Sala de Ensaio
+> A equipa vive cenas reais de trabalho (feedback difícil, negociação, dar más notícias) em modo teatro estruturado. Aprendem fazendo, não ouvindo. Antigo "Corporate Roleplay", renomeado em Out 2026 para deixar de soar a exercício obrigatório de RH.
 
 **Família:** 🏢 Hive
 **Duração:** meio-dia a dia inteiro (3-6h)
-**Participantes:** 8–20
+**Participantes:** 8-20
 **Local:** sala espaçosa com espaço para "cena" + audiência
 **Estação:** todo o ano
 **Público-alvo:** equipas comerciais, vendas, gestão de conflito, gestão de projecto, RH
 
 ## Objectivo pedagógico
-Resolução de conflitos, feedback assertivo, negociação, escuta activa. **Aprender-fazendo em vez de aprender-ouvindo.** É a antítese da formação corporate tradicional.
+Foco reduzido face à versão original: só **feedback** e **negociação**, sem drama pesado nem cenas de conflito activo. Aprender-fazendo em vez de aprender-ouvindo. Antítese da formação corporate tradicional.
 
 ## O que a equipa vive
-Facilitador apresenta 4-6 cenas: cliente insatisfeito, feedback negativo a colaborador, negociação com fornecedor, reunião com sócio disruptivo, etc. Dois voluntários por cena — outros são "audiência engaged" (comentam pós-cena). Após cada cena, dinâmica de re-play: "e se fosse assim?".
+Facilitador apresenta 4-6 cenas: dar feedback difícil a colega/subordinado, negociar preço/prazo com cliente, negociar internamente entre pares. Dois voluntários por cena e o resto é "audiência engaged" (comentam pós-cena). Após cada cena, dinâmica de re-play: "e se fosse assim?".
 
-## Cenas típicas (banco)
+## Cenas típicas (banco reduzido, só feedback e negociação)
 
-- **Cliente insatisfeito** — cliente exige reembolso injusto; comercial tem de recusar sem perder relação
-- **Feedback difícil** — dizer a um colaborador de longa data que a performance caiu
-- **Negociação de preço** — cliente quer 30% desconto; vendedor tem margem 10%
-- **Conflito entre pares** — dois gestores discutem prioridades de departamento
-- **Onboarding chato** — novo colaborador sente-se ignorado, precisa dizer algo
-- **Salto salarial** — colaborador pede aumento; gestor não tem orçamento
+- **Feedback difícil** - dizer a um colaborador de longa data que a performance caiu
+- **Negociação de preço** - cliente quer 30% desconto; vendedor tem margem 10%
+- **Reajustar prazo** - projecto vai derrapar; contar ao stakeholder sem perder o próximo pedido
+- **Onboarding chato** - novo colaborador sente-se ignorado, precisa dizer algo à liderança
+- **Salto salarial** - colaborador pede aumento; gestor não tem orçamento
+- **Negociar internamente** - dois pares alinham prioridade divergente sem escalar
 
 ## Equipamento necessário
 
@@ -188,11 +188,11 @@ Facilitador apresenta 4-6 cenas: cliente insatisfeito, feedback negativo a colab
 | Cena 5 (super-cena final) | 30 min | Cena complexa com 4-5 pessoas | Executa |
 | Fecho + fotos | 20 min | Convida a levar 1 skill | Sintetiza |
 
-## Facilitador — checklist
+## Facilitador - checklist
 - [ ] Ter 10+ cenas de banco, escolher 4-5 alinhadas com o problema real do cliente
-- [ ] Nunca forçar ninguém a fazer cena — voluntariado
+- [ ] Nunca forçar ninguém a fazer cena - voluntariado
 - [ ] Facilitar bem o replay: "e se a Ana tivesse dito X em vez de Y?"
-- [ ] Nunca ridicularizar quem faz cena — celebrar coragem
+- [ ] Nunca ridicularizar quem faz cena - celebrar coragem
 - [ ] Time-boxing rigoroso (senão vira teatro)
 - [ ] Ter 2-3 cenas "hardcore" opcionais para C-level
 
@@ -202,7 +202,7 @@ Facilitador apresenta 4-6 cenas: cliente insatisfeito, feedback negativo a colab
 - **O que levam:** vídeos das cenas (se autorização), grelha de skills observados, plano de acção 30 dias
 
 ## Follow-up
-- **Grelha comportamental** — quem mostrou skill de escuta, feedback, negociação. Óptimo para o RH mapear talentos.
+- **Grelha comportamental** - quem mostrou skill de escuta, feedback, negociação. Óptimo para o RH mapear talentos.
 - Vídeo curto (opcional) para reuso interno
 - Convite para 3 meses depois: "vamos rever as cenas em pequeno grupo?"
 
@@ -210,7 +210,7 @@ Facilitador apresenta 4-6 cenas: cliente insatisfeito, feedback negativo a colab
 
 | Risco | Mitigação |
 |---|---|
-| Alguém recusa fazer cena | OK — é audiência engaged |
+| Alguém recusa fazer cena | OK - é audiência engaged |
 | Cena vira desconforto real (conflito activo) | Facilitador corta, redireciona para 1-1 privado |
 | Cena vira paródia (sem seriedade) | Facilitador puxa energia com cena mais complexa |
 | Alguém expõe caso real (delicado) | Facilitador enquadra "só ficção, sem reais" |
@@ -246,20 +246,20 @@ Preço-alvo: **~35-40€/pax**. Ver \`custos.md\`.
 
 **Família:** 🏢 Hive
 **Duração:** meio-dia a dia inteiro (3-6h)
-**Participantes:** 8–30 (mesas de 4-6)
+**Participantes:** 8-30 (mesas de 4-6)
 **Local:** sala ampla com mesas separadas, muitas paredes brancas ou flipcharts
 **Estação:** todo o ano
 **Público-alvo:** marketing, produto, inovação, gestão que precisa de novas ideias mensuráveis
 
 ## Objectivo pedagógico
-Ideação estruturada (quantidade → qualidade), filtragem colectiva, alinhamento em prioridades. Anti-brainstorm "para dizer que se fez brainstorm" — este entrega saída acionável.
+Ideação estruturada (quantidade → qualidade), filtragem colectiva, alinhamento em prioridades. Anti-brainstorm "para dizer que se fez brainstorm" - este entrega saída acionável.
 
 ## O que a equipa vive
 Facilitador lança 1 pergunta central (ex: "Como duplicamos a retenção em 12 meses?" ou "Que produto lançamos em 2027?"). Sessão em 4 fases:
-1. **Divergir** (silêncio + post-its) — 40 min, 100+ ideias
-2. **Convergir** (afinidade + votação) — 45 min, top 10
-3. **Aprofundar** (canvas por ideia) — 60 min, top 3
-4. **Priorizar + comprometer** (matriz esforço/impacto + owners) — 45 min
+1. **Divergir** (silêncio + post-its) - 40 min, 100+ ideias
+2. **Convergir** (afinidade + votação) - 45 min, top 10
+3. **Aprofundar** (canvas por ideia) - 60 min, top 3
+4. **Priorizar + comprometer** (matriz esforço/impacto + owners) - 45 min
 
 ## Equipamento necessário
 
@@ -291,22 +291,22 @@ Facilitador lança 1 pergunta central (ex: "Como duplicamos a retenção em 12 m
 | Comprometer (owners + prazos) | 30 min | Cronómetro final | Assume tarefas |
 | Fecho | 15 min | Sintetiza | Regista |
 
-## Facilitador — checklist
-- [ ] Pergunta central bem formulada (não muito ampla, não estreita) — trabalhar com cliente 1 semana antes
+## Facilitador - checklist
+- [ ] Pergunta central bem formulada (não muito ampla, não estreita) - trabalhar com cliente 1 semana antes
 - [ ] Templates canvas prontos e testados
 - [ ] Regras claras (não julgar, quantidade > qualidade em divergência, silenciar telemóveis)
 - [ ] Iluminação boa (energia da sala depende)
-- [ ] Ritmo firme — não deixar arrastar
+- [ ] Ritmo firme - não deixar arrastar
 - [ ] Cameraman para capturar paredes cheias de post-its (foto entregável)
 - [ ] Facilitador NÃO opina em ideias
 
 ## Brief para o cliente
-- **O que vive:** "Vão sair com um roteiro de 3 acções concretas e responsáveis. Não é workshop 'a acabar em nada'. A pergunta central é vossa — a saída é vossa. Nós somos a estrutura."
+- **O que vive:** "Vão sair com um roteiro de 3 acções concretas e responsáveis. Não é workshop 'a acabar em nada'. A pergunta central é vossa - a saída é vossa. Nós somos a estrutura."
 - **O que traz:** disposição para gerar sem editar, roupa confortável
 - **O que levam:** relatório com 100+ ideias documentadas + roteiro com top-3 + owners + prazos + fotos das paredes
 
 ## Follow-up
-- **Relatório completo** — 100+ ideias tabuladas, agrupadas, votadas
+- **Relatório completo** - 100+ ideias tabuladas, agrupadas, votadas
 - Roteiro top-3 com canvas preenchido
 - Fotos alta resolução das paredes de trabalho
 - Follow-up call 30 dias depois: "estão a executar? O que travou?"
@@ -333,328 +333,365 @@ Preço-alvo: **~40-45€/pax**. Ver \`custos.md\`.
 `,
   },
   {
-    code: `hive-04-personality-code-disc`,
-    name: `🔍 The Personality Code — DISC/FLEX`,
-    tagline: `⭐ **Âncora premium do catálogo Hive.** Perfil comportamental oficial DISC/FLEX + workshop de aplicação em equipa. Ticket alto, entregável físico (relatórios).`,
+    code: `hive-04-the-trail-code`,
+    name: `🧭 The TRAIL Code`,
+    tagline: `⭐ **Âncora premium do catálogo Hive.** Perfil de valores **TRILHA** com o instrumento próprio **TRAIL** (Backpackers Labs) + workshop de aplicação em equipa. Entregável físico (relatórios) e, ao contrário do DISC, **sem licença de terceiros e sem certificação externa**.`,
     family: "hive",
-    durationLabel: `dia inteiro (6h + 1h por relatório individual)`,
+    durationLabel: `dia inteiro (6h + relatório individual)`,
     paxMin: 6,
     paxMax: 20,
-    pricePerPaxMin: 70,
-    pricePerPaxMax: 90,
-    priceTargetMin: 70,
-    priceTargetMax: 90,
-    targetAudience: `C-level, equipas de gestão, novos comités, empresas em fase de contratação intensa`,
+    pricePerPaxMin: null,
+    pricePerPaxMax: null,
+    priceTargetMin: null,
+    priceTargetMax: null,
+    targetAudience: `C-level, equipas de gestão, novos comités, empresas em contratação intensa`,
     sortOrder: 4,
-    body: `# 🔍 The Personality Code — DISC/FLEX
-> ⭐ **Âncora premium do catálogo Hive.** Perfil comportamental oficial DISC/FLEX + workshop de aplicação em equipa. Ticket alto, entregável físico (relatórios).
+    body: `# 🧭 The TRAIL Code
+> ⭐ **Âncora premium do catálogo Hive.** Perfil de valores **TRILHA** com o instrumento próprio **TRAIL** (Backpackers Labs) + workshop de aplicação em equipa. Entregável físico (relatórios) e, ao contrário do DISC, **sem licença de terceiros e sem certificação externa**.
 
 **Família:** 🏢 Hive
-**Duração:** dia inteiro (6h + 1h por relatório individual)
-**Participantes:** 6–20 (mais que 20 perde qualidade individual)
-**Local:** sala com internet fiável (para questionário online)
+**Instrumento:** **TRAIL by Backpackers Labs** - self-assessment TRILHA em 6 eixos (T/R/I/L/H/A), 42 perguntas Likert, score 0-100 por eixo + arquétipo dominante. Ver [\`../../labs/trail-arquitectura.md\`](../../labs/trail-arquitectura.md).
+**Local:** sala com internet fiável (assessment online)
 **Estação:** todo o ano
-**Público-alvo:** C-level, equipas de gestão, novos comités, empresas em fase de contratação intensa
+**Público-alvo:** C-level, equipas de gestão, novos comités, empresas em contratação intensa
 
-## ⚠️ Pré-requisito de credibilidade
+---
 
-**Certificação DISC oficial** (ou FLEX ou outro instrumento reconhecido). Sem certificação:
-- Não vender esta actividade (compromete a marca)
-- **Alternativa:** partnership com facilitador certificado externo (revenue-share)
+## ⚠️ Posicionamento honesto (ler antes de vender)
+O TRAIL **ainda não tem validação psicométrica formal.** Vender como **"reflexão e linguagem comum de equipa"**, **nunca** como "diagnóstico científico". É esta a diferença face ao antigo argumento DISC ("baseado em 30 anos de ciência") - que deixámos de usar.
+- ✅ Dizer: *"uma ferramenta de auto-reflexão à volta dos valores que nos definem - dá à equipa uma linguagem comum."*
+- ❌ Não dizer: *"diagnóstico validado / mede personalidade / prevê performance."*
+- **A prazo:** contratar psicólogo consultor para revisão do banco de perguntas (ver roadmap TRAIL, Fase 3+). Aí o argumento sobe de nível.
 
-Custo certificação: ~800-1500€, 5-7 dias de formação. Fazer 1x, amortiza em 10 vendas.
+## Vantagem vs. DISC (porque trocámos)
+| | DISC (antigo) | TRAIL (agora) |
+|---|---|---|
+| Certificação externa | Obrigatória (~800-1500€) | **Nenhuma - é nosso** |
+| Licença por participante | ~15-25€/pax a terceiros | **0€ - instrumento próprio** |
+| Narrativa | Genérica, de terceiros | **TRILHA - a nossa marca** |
+| Efeito de ecossistema | Nenhum | **Funil para o SaaS TRAIL (Labs)** |
+
+---
+
+## Dois formatos (decisão comercial)
+
+### 🔹 Formato PREMIUM - "The TRAIL Code" (dia inteiro)
+- **Duração:** dia inteiro (6h + relatório individual)
+- **Participantes:** 6-20 (acima de 20 perde qualidade individual)
+- **Público:** C-level, gestão, novos comités
+- **Entregável:** relatório individual extenso + **mapa TRILHA da equipa** + plano de 30 dias
+- **Preço-alvo:** **~70-90€/pax**
+
+### 🔸 Formato LITE - "The TRAIL Code · intro" (meio-dia) - **funil para o SaaS**
+- **Duração:** meio-dia (3h)
+- **Participantes:** até 30
+- **Público:** equipas gerais; porta de entrada
+- **Entregável:** perfil individual (relatório curto) + dinâmica de equipa
+- **Preço-alvo:** **~45-60€/pax**
+- **Objectivo estratégico:** demonstrar o TRAIL → converter a empresa numa subscrição **TRAIL Team** (~12€/pax/mês, SaaS Labs). Este formato pode ser vendido quase ao custo se o *upsell* recorrente estiver na mesa.
+
+---
 
 ## Objectivo pedagógico
-Autoconhecimento comportamental + adaptação de estilos + comunicação entre perfis diferentes. Entregável = relatório individual (10-15 páginas) que a pessoa leva para a vida.
+Autoconhecimento à volta dos valores TRILHA + linguagem comum de equipa + adaptação de estilos. Cada pessoa sai com o seu arquétipo dominante e percebe como se complementa (ou atrita) com os outros.
 
 ## O que a equipa vive
-
-1. **Pré-evento:** cada pessoa faz questionário online (25 min) 1 semana antes
+1. **Pré-evento:** cada pessoa faz o assessment TRAIL online (~20 min) na semana anterior.
 2. **Dia do evento:**
-   - Manhã: descoberta do próprio perfil + partilha em roda
-   - Almoço: partilha informal
-   - Tarde: dinâmicas de aplicação (comunicação cruzada, feedback ajustado ao estilo, prevenção de conflito)
-3. **Pós-evento:** relatório individual + plano de aplicação 30 dias
+   - Descoberta do próprio perfil TRILHA + partilha em roda
+   - Dinâmicas de aplicação (comunicação entre perfis, feedback ajustado, prevenção de atrito)
+   - Construção do **mapa TRILHA da equipa** (onde estão as forças e os gaps de valores)
+3. **Pós-evento:** relatório individual + plano de aplicação de 30 dias (+ proposta TRAIL Team, no formato lite).
 
 ## Equipamento necessário
 
 | Item | Quantidade | Reutilizável |
 |---|---:|---|
-| Licenças DISC (uma por pax) | Por pax | Consumível (~15-25€/lic) |
-| Relatórios impressos personalizados | 1 por pax | Consumível |
-| Roda de perfis grande (parede) | 1 | ✅ |
-| Cartões cor por perfil (D/I/S/C) | Set | ✅ |
+| Acesso ao TRAIL (assessment online) | 1 por pax | **Próprio - custo marginal ~0** |
+| Relatórios impressos personalizados | 1 por pax | Consumível (impressão) |
+| Mapa TRILHA de equipa (parede/painel) | 1 | ✅ |
+| Cartões por eixo TRILHA (T/R/I/L/H/A) | Set | ✅ |
 | Templates de dinâmicas | Set | ✅ |
-| Bloco personalizado para notas | 1 por pax | Consumível |
+| Bloco para notas | 1 por pax | Consumível |
 
-**Custo material total** ≈ 150€ + relatórios (variável). Facilitador certificado obrigatório.
+**Custo material total** ≈ 40-60€ (impressão + consumíveis). **Sem licenças de terceiros.**
 
-## Fluxo (dia inteiro)
+## Fluxo (formato premium, dia inteiro)
 
 | Fase | Tempo | Facilitador | Equipa |
 |---|---|---|---|
 | Chegada + café | 20 min | Recebe | Chega |
-| Contexto DISC (o modelo) | 45 min | Ensina o modelo | Aprende |
-| Reveal individual perfis | 45 min | Cada pessoa recebe o seu | Descobre |
-| Ronda partilha | 60 min | Facilita: "isto surpreende-te?" | Partilha |
+| Contexto TRILHA (os 6 valores) | 40 min | Apresenta o modelo TRILHA | Aprende |
+| Reveal individual de perfis | 45 min | Cada pessoa recebe o seu arquétipo | Descobre |
+| Ronda de partilha | 60 min | Facilita: "isto surpreende-te?" | Partilha |
 | Almoço | 60 min | Convive | Descomprime |
-| Dinâmica 1: comunicar cruzado | 45 min | Cenas por perfil oposto | Executa |
-| Dinâmica 2: gerir conflito | 45 min | Simulação | Executa |
-| Aplicação na equipa | 45 min | "Mapa da equipa" na parede | Colabora |
+| Dinâmica 1: comunicar entre valores | 45 min | Cenas por perfis complementares | Executa |
+| Dinâmica 2: gerir atrito | 45 min | Simulação | Executa |
+| Mapa TRILHA da equipa | 45 min | Constrói o mapa na parede | Colabora |
 | Plano de 30 dias | 30 min | Cada um define compromisso | Compromete-se |
-| Fecho | 15 min | Sintetiza | Regista |
+| Fecho (+ intro TRAIL Team no lite) | 15 min | Sintetiza | Regista |
 
-## Facilitador — checklist
-- [ ] Certificado DISC ou FLEX válido (**impossível fazer sem**)
-- [ ] Enviar questionário 7 dias antes
-- [ ] Analisar resultados 2 dias antes (para preparar dinâmicas de aplicação)
-- [ ] Preparar relatórios impressos personalizados
-- [ ] Ter roda de perfis visível
-- [ ] Nunca julgar um perfil (só diferentes, nunca "melhor")
-- [ ] Preparar 3-4 exemplos reais para cada perfil
+## Facilitador - checklist
+- [ ] Assessment TRAIL enviado 7 dias antes; confirmar que todos completam
+- [ ] Rever resultados 2 dias antes (preparar dinâmicas à medida dos perfis)
+- [ ] Relatórios individuais impressos
+- [ ] Painel do mapa TRILHA pronto
+- [ ] Nunca julgar um perfil (valores diferentes, nunca "melhor")
+- [ ] Ter 3-4 exemplos reais por eixo TRILHA
+- [ ] (Lite) preparar a proposta TRAIL Team para o fecho
 
 ## Brief para o cliente
-- **O que vive:** "Vão descobrir o vosso perfil comportamental por baseado em ciência (30 anos de investigação). Vão sair com uma linguagem comum para falar sobre estilos. Vão saber por que aquela pessoa vos irrita — e como comunicar melhor com ela."
-- **O que traz:** honestidade no questionário, disposição para autoanálise
-- **O que levam:** relatório individual (10-15 pág), mapa da equipa, plano de 30 dias
+- **O que vive:** "Vão descobrir o vosso perfil de valores TRILHA e sair com uma linguagem comum para falar sobre estilos e complementaridades na equipa."
+- **Enquadramento honesto:** "É uma ferramenta de reflexão à volta dos vossos valores - não um teste clínico. O valor está na conversa que abre."
+- **O que traz:** honestidade no assessment, disposição para autoanálise.
+- **O que levam:** relatório individual, mapa TRILHA da equipa, plano de 30 dias.
 
 ## Follow-up
-- Relatório individual encadernado (via email + versão física opcional)
-- **Mapa da equipa** — infográfico com todos os perfis, dinâmicas de comunicação recomendadas
-- Sessão follow-up 60 dias (opcional, ~40% clientes contratam) — revisita perfis, ajusta plano
-- Convite para "shadowing" — 1 mês depois, observar 1 reunião real da equipa e dar feedback
+- Relatório individual (email + físico opcional)
+- **Mapa TRILHA da equipa** - infográfico com todos os perfis + dinâmicas recomendadas
+- Sessão follow-up 60 dias (opcional)
+- **(Lite) Upsell:** proposta de subscrição **TRAIL Team** para acompanhamento contínuo - o team building torna-se cliente recorrente do SaaS
 
 ## Riscos & mitigação
 
 | Risco | Mitigação |
 |---|---|
-| Alguém "não gosta do seu perfil" | Enquadramento: perfis são pontos de vista, não sentenças |
-| Perfil usado para julgar / rotular | Regra clara: perfil é lente, não etiqueta |
-| Cliente quer "medir se A é melhor gestor que B" | Recusar — DISC não mede performance |
+| Cliente espera "diagnóstico científico" | Enquadrar como reflexão desde o 1º contacto; não prometer validação |
+| Alguém "não gosta do seu perfil" | Enquadramento: valores são lentes, não sentenças |
+| Perfil usado para julgar/rotular | Regra clara: perfil é lente, não etiqueta |
+| Cliente quer "medir se A é melhor que B" | Recusar - o TRAIL não mede performance |
 | Ronda torna-se demasiado íntima | Facilitador ajusta profundidade |
 
 ## Adaptações
-
-- **Small team (6-10):** rondas mais profundas, mais dinâmicas em duplas
-- **C-level (8-12):** enfoque em delegação, comunicação estratégica, feedback executivo
-- **Após reestruturação:** enfoque em mapear a nova equipa
-- **Comercial:** enfoque em adaptar estilo ao cliente
-- **Distribuído:** possível 100% online (Zoom + Miro + relatórios digitais)
+- **Small team (6-10):** rondas mais profundas, dinâmicas em duplas
+- **C-level (8-12):** foco em delegação, comunicação estratégica
+- **Após reestruturação:** foco em mapear a nova equipa
+- **Distribuído:** 100% online (o TRAIL já é digital) + Miro + relatórios digitais
 
 ## Notas de custos
-Preço-alvo: **~70-90€/pax**. Ticket alto justificado pelo entregável físico (relatórios) e certificação.
-**Muito superior à maioria das actividades — vender para C-level e gestão média, não para toda a empresa.**
+Premium **~70-90€/pax** (margem sobe vs. DISC - sem licença). Lite **~45-60€/pax** (funil para TRAIL Team). Ver [\`../custos.md\`](../custos.md). Vender premium a C-level/gestão; lite como entrada + upsell SaaS.
 `,
   },
   {
-    code: `hive-05-big-pub-quiz`,
-    name: `🧠 Big Pub Quiz`,
-    tagline: `Um quiz colectivo, temático, animado. Zero preparação. Ambiente relaxado. Ganha a equipa que sabe mais + colabora mais rápido.`,
+    code: `hive-05-backpackers-kickoff`,
+    name: `🚀 Backpackers Kickoff`,
+    tagline: `Meio-dia que junta planeamento trimestral com actividade de coesão. Substitui a manhã de slides + almoço + jantar que ninguém recorda em Junho.`,
     family: "hive",
-    durationLabel: `2-3h (à noite ou após reunião)`,
+    durationLabel: `meio-dia (4h)`,
     paxMin: 10,
-    paxMax: 50,
-    pricePerPaxMin: 30,
-    pricePerPaxMax: 35,
-    priceTargetMin: 30,
-    priceTargetMax: 35,
-    targetAudience: `qualquer equipa, muito bom para fecho de ano, aniversários, kickoffs`,
+    paxMax: 60,
+    pricePerPaxMin: 45,
+    pricePerPaxMax: 55,
+    priceTargetMin: 45,
+    priceTargetMax: 55,
+    targetAudience: `empresas que fazem quarterly kickoffs (tech PMEs, consultoras, agências, comercial)`,
     sortOrder: 5,
-    body: `# 🧠 Big Pub Quiz
-> Um quiz colectivo, temático, animado. Zero preparação. Ambiente relaxado. Ganha a equipa que sabe mais + colabora mais rápido.
+    body: `# 🚀 Backpackers Kickoff
+> Meio-dia que junta planeamento trimestral com actividade de coesão. Substitui a manhã de slides + almoço + jantar que ninguém recorda em Junho.
 
 **Família:** 🏢 Hive
-**Duração:** 2-3h (à noite ou após reunião)
-**Participantes:** 10–50 (equipas de 4-6)
-**Local:** sala grande, restaurante, quinta de eventos, escritório com pizza
-**Estação:** todo o ano
-**Público-alvo:** qualquer equipa, muito bom para fecho de ano, aniversários, kickoffs
+**Duração:** meio-dia (4h)
+**Participantes:** 10-60
+**Local:** sala espaçosa + espaço exterior imediato (jardim, terraço, quinta próxima)
+**Estação:** todo o ano (idealmente início de cada trimestre)
+**Público-alvo:** empresas que fazem quarterly kickoffs (tech PMEs, consultoras, agências, comercial)
+
+**Novo em 2026.** Ancora **contrato anual** (4 sessões/ano) muito mais fácil que team building one-off.
 
 ## Objectivo pedagógico
-Colaboração leve, celebração, descompressão. **É o entretenimento inteligente do catálogo.** Baixa exigência emocional, alta energia.
+Fechar o trimestre anterior e abrir o próximo com a equipa alinhada em objectivos e coesa entre si. Contribuir para que "kickoff" deixe de significar "PowerPoint + café" e passe a significar "momento que a equipa lembra".
 
 ## O que a equipa vive
-6-8 rondas de 10 perguntas. Temas: cultura geral, empresa (histórico da empresa + curiosidades), história de Portugal, música anos 90-2000, cinema, cultura pop, "adivinha o colega" (fotos de infância), etc. Facilitador é MC. Prémios simbólicos por ronda. Grande prémio final.
-
-## Rondas típicas
-
-1. **Warm-up geral** (cultura geral leve)
-2. **Sobre a empresa** — perguntas personalizadas (preparadas com o cliente 1 semana antes)
-3. **Adivinha o colega** — foto de infância → adivinhar quem é
-4. **Música** — reconhecer canções (áudio)
-5. **Imagem** — adivinhar filme/série pela imagem
-6. **Rapid fire** — perguntas rápidas, 10 seg por resposta
-7. **Ronda final "hard"** — perguntas difíceis, mais pontos
-8. **Bónus (opcional)** — desafio físico rápido
+1. **Bloco estratégico** (90 min): review OKRs / metas do trimestre anterior + reveal + priorização das metas do próximo trimestre. Dinâmica facilitada (não é apresentação de topo). Cada equipa contribui.
+2. **Actividade de coesão** (90 min): mini treasure hunt ou desafio Trials-lite no exterior. Equipas misturadas propositadamente (não os silos habituais).
+3. **Almoço** (60 min): partilha informal com energia alta do exterior.
 
 ## Equipamento necessário
 
 | Item | Quantidade | Reutilizável |
 |---|---:|---|
-| Projector + tela + som | 1 set | ✅ (aluguer se n/a) |
-| Slides preparados (rondas) | Set | ✅ (adaptar por cliente) |
-| Cartões resposta impressos | 1 set por equipa por ronda | Consumível |
-| Buzzers ou sinos por equipa (opcional) | 4-8 | ✅ |
-| Prémios simbólicos por ronda | 6-8 | Consumível |
-| Grande prémio final | 1 | Consumível |
-| Microfone | 1 | ✅ |
+| Sala com projector + flipcharts | 1 | Cliente |
+| Post-its + marcadores | Kit por 10 pax | Consumível |
+| Board OKR facilitado (imprimir A3) | 1 por equipa | Consumível |
+| Kit outdoor (mapa, enigmas, cronómetro) | 1 por equipa | ✅ |
+| Bandanas de cor por equipa | 1 por pax | Consumível |
+| Timer visível grande | 1 | ✅ |
 
-**Custo material** ≈ 40€.
+**Custo material** ≈ 60€. Ver \`../custos.md\`.
 
-## Fluxo
+## Fluxo (4h)
 
 | Fase | Tempo | Facilitador | Equipa |
 |---|---|---|---|
-| Boas-vindas + regras | 10 min | Anima como MC | Diverte-se |
-| Formação equipas + nomes | 10 min | Facilita | Escolhe nome, cria team |
-| Ronda 1 | 15 min | Apresenta perguntas | Responde |
-| Ronda 2 (empresa) | 15 min | Enquadra | Responde + comenta |
-| Rondas 3-4 (foto colegas, música) | 30 min | Anima | Ri e responde |
-| Ronda 5-6 (imagem, rapid fire) | 25 min | Cronómetro | Responde rápido |
-| Ronda 7 (hard) | 20 min | Sério | Concentra |
-| Cerimónia final | 15 min | Anuncia vencedores | Celebra |
+| Chegada + energia inicial | 15 min | Ice-breaker rápido | Aquece |
+| Review trimestre anterior | 30 min | Facilita walking-post-it (o que resultou/não) | Escreve, cola, discute |
+| Reveal metas trimestre novo | 20 min | Apresenta com CEO/liderança | Escuta |
+| Priorização em equipa | 40 min | Divide em grupos, entrega board OKR | Discute, prioriza |
+| Transição para exterior | 10 min | Mistura equipas para coesão | Muda |
+| Actividade de coesão (Trials-lite) | 75 min | Modera, tira fotos | Compete/colabora |
+| Almoço + fecho | 60 min | Facilita pequena partilha entre pratos | Come, partilha |
 
-## Facilitador — checklist
-- [ ] Slides preparados (2 sem antes) com perguntas específicas da empresa
-- [ ] Testar projector + som antes
-- [ ] Ter prémios simbólicos por ronda
-- [ ] Buzzers ou sinos preparados
-- [ ] Preparar 5-10 perguntas de reserva para desempate
-- [ ] Cronómetro visível
-- [ ] Ser bom MC — energia alta, humor, ritmo
+## Facilitador - checklist antes do dia
+- [ ] Reunião 1 semana antes com CEO/liderança para alinhar mensagem-âncora do trimestre
+- [ ] OKRs do trimestre anterior recolhidos e sintetizados
+- [ ] Board OKR novo pré-impresso com estrutura
+- [ ] Reconhecimento do espaço exterior (2 dias antes)
+- [ ] Plano B indoor se chuva forte (actividade Hive de substituição)
+- [ ] Confirmar almoço com fornecedor
+- [ ] Kit outdoor testado
 
-## Brief para o cliente
-- **O que vive:** "Vão passar 2 horas em ambiente relaxado a jogar em equipa. Vão descobrir quem sabe muito de cultura pop e quem sabe mesmo detalhes da história da empresa. É o formato ideal para fim de ano, kickoff, ou aniversário da empresa."
-- **O que traz:** disposição para brincar, competitividade sã
-- **O que levam:** fotos + vídeo curto + certificado equipa vencedora
+## Brief para o cliente (pré-sessão)
+- **O que vive:** "A vossa equipa vai fechar o trimestre e abrir o próximo em modo participativo. Não vai ver slides durante 2 horas. Vai contribuir, decidir, alinhar e sair alinhada e coesa."
+- **O que traz:** roupa smart casual que aguente 90 min no exterior; disposição para se envolver
+- **O que levam:** board OKR fotografado + fotos + resumo executivo 1 pág enviado no dia seguinte
 
 ## Follow-up
-- Fotos + vídeo montado
-- Slide "equipa vencedora" para o mural do escritório
-- Slides do quiz partilhados para reuso interno futuro
+- Resumo executivo 1 página em 24h (OKRs priorizados + energia observada)
+- 10-15 fotos editadas
+- Recomendação personalizada de qual formato Synergy fazer no trimestre seguinte
+- **Óptimo upsell:** contrato anual (4 kickoffs) com 20% desconto
 
 ## Riscos & mitigação
 
 | Risco | Mitigação |
 |---|---|
-| Uma equipa vai claramente à frente | Rondas em que o vencedor troca (rapid fire, imagem) |
-| Perguntas muito difíceis | Ronda 7 tem "hard" mas as outras são acessíveis |
-| Alguém não sabe nada | Nome da equipa + rondas colaborativas nivelam |
-| Cliente quer perguntas específicas mas não fornece dados | Trabalhar 2 sem antes com pedido de "20 factos únicos da empresa" |
+| Liderança quer só slides | Recusar formato. Ou renegociar como "kickoff clássico + fechar com actividade". |
+| Discussão de OKRs foge do prazo | Time-boxing rígido, facilitador com timer visível |
+| Chuva a meio | Plano B: mover para sala interior, adaptar actividade |
+| Equipas queixam-se de "misturar" | Enquadrar: "coesão faz-se com quem não trabalhamos habitualmente" |
+| Almoço mau | Fornecedor testado; nunca improvisar |
 
 ## Adaptações
 
-- **Small team (10-15):** 2-3 equipas, rondas mais longas
-- **Grande grupo (50):** 8-10 equipas, cerimónia final estruturada
-- **Fim de ano:** ronda temática sobre o ano da empresa
-- **Kickoff Janeiro:** ronda "adivinha objectivos" (revela objectivos anuais no formato de perguntas)
-- **Distribuído:** versão Kahoot online — funciona, perde ambiente físico
-- **Combinar com jantar:** ronda entre pratos + prémio no dessert
+- **Small team (10-15 pax):** 1 só equipa outdoor, mais tempo em OKRs individuais
+- **Grande grupo (60+):** 2 facilitadores, 5-6 sub-equipas, agenda mais compacta
+- **Empresa distribuída:** híbrido, remoto em call para bloco estratégico e presencial só coesão nas cidades onde há massa crítica
+- **Tech PME early-stage:** dropar OKRs formais, foco em "3 prioridades sentidas"
+
+## Recurring revenue
+Vender como **contrato anual** (4 sessões, 1 por trimestre):
+- 4 × 2.000€ = 8.000€/ano líquido (a 40 pax × 50€/pax)
+- 20% desconto anual = 6.400€/ano líquido
+- Previsível, ancorado no calendário do cliente, óptima ferramenta de fidelização
 
 ## Notas de custos
-Preço-alvo: **~30-35€/pax**. Actividade mais leve — óptima para fecho de projecto, aniversário, fim de ano.
+Preço-alvo: **~45-55€/pax**. Ver \`../custos.md\`.
 `,
   },
   {
-    code: `hive-06-backpackers-beat`,
-    name: `🥁 Backpackers Beat`,
-    tagline: `**Novidade 2026.** Drum circle facilitado — 60-90 minutos de percussão colectiva em círculo. Sem experiência musical. Sem palavras. Só ritmo e escuta.`,
+    code: `hive-06-backpackers-onboarding`,
+    name: `🎒 Backpackers Onboarding Day`,
+    tagline: `Um dia inteiro em que uma leva de novos colaboradores entra na cultura da empresa através de uma experiência partilhada, não de um PDF de 40 páginas.`,
     family: "hive",
-    durationLabel: `90 minutos a 2h (activo) + convívio`,
-    paxMin: 15,
-    paxMax: 60,
-    pricePerPaxMin: 65,
-    pricePerPaxMax: 80,
-    priceTargetMin: 65,
-    priceTargetMax: 80,
-    targetAudience: `empresas em fase de "reconstruir cultura", pós-fusão, saúde/wellbeing corporativo, celebrações`,
+    durationLabel: `dia inteiro (8h)`,
+    paxMin: 5,
+    paxMax: 30,
+    pricePerPaxMin: 40,
+    pricePerPaxMax: 50,
+    priceTargetMin: 40,
+    priceTargetMax: 50,
+    targetAudience: `empresas em crescimento com 5+ new hires/mês (tech PMEs Lisboa/Porto/Coimbra, consultoras, retalho em expansão)`,
     sortOrder: 6,
-    body: `# 🥁 Backpackers Beat
-> **Novidade 2026.** Drum circle facilitado — 60-90 minutos de percussão colectiva em círculo. Sem experiência musical. Sem palavras. Só ritmo e escuta.
+    body: `# 🎒 Backpackers Onboarding Day
+> Um dia inteiro em que uma leva de novos colaboradores entra na cultura da empresa através de uma experiência partilhada, não de um PDF de 40 páginas.
 
-**Família:** 🏢 Hive (com adaptação outdoor)
-**Duração:** 90 minutos a 2h (activo) + convívio
-**Participantes:** 15–60 (limite = número de instrumentos)
-**Local:** sala grande com boa acústica ou espaço outdoor coberto
+**Família:** 🏢 Hive
+**Duração:** dia inteiro (8h)
+**Participantes:** 5-30 novos colaboradores por sessão
+**Local:** espaço próprio da empresa (manhã) + espaço exterior próximo (tarde)
 **Estação:** todo o ano
-**Público-alvo:** empresas em fase de "reconstruir cultura", pós-fusão, saúde/wellbeing corporativo, celebrações
+**Público-alvo:** empresas em crescimento com 5+ new hires/mês (tech PMEs Lisboa/Porto/Coimbra, consultoras, retalho em expansão)
 
-**Novidade — não estava no catálogo original.** Referência PT: Emotion e Cegoc oferecem versões. Diferenciação: Backpackers usa instrumentos artesanais + facilitador com formação musical + storytelling da Amazónia/África de onde vêm os ritmos.
+**Novo em 2026.** Cliente que contrata mensalmente ancora contrato anual (12 sessões) muito mais previsível.
 
 ## Objectivo pedagógico
-Escuta activa não-verbal, sincronização de grupo, wellbeing (libertação de endorfinas), quebra de barreiras hierárquicas (todos são iguais no círculo).
+Compressão do tempo-até-integração cultural. Nos primeiros 30 dias, o colaborador novo decide se "encaixa" ou não. Um Onboarding Day estruturado no dia 1 ou 2 acelera esta decisão para o lado certo. Cria um "primeiro dia memorável" partilhado que gera vínculo horizontal (entre novos) e vertical (com a liderança presente).
 
 ## O que a equipa vive
-Facilitador (com formação em percussão) apresenta uma tribo/ritmo (ex: djembes africanos, ritmo brasileiro). Cada pessoa recebe um instrumento. Facilitador ensina 3-4 ritmos base. A equipa toca em conjunto, camadas em cima de camadas. No fim, "jam session" livre. Momento profundo, quase espiritual.
+**Manhã (4h) — Imersão cultural**
+- Boas-vindas com CEO/People Lead
+- História da empresa (não slides; contada em roda com objectos)
+- Cenas de "como resolvemos aqui" (versão soft de Sala de Ensaio)
+- Almoço com colaboradores veteranos como buddies
+
+**Tarde (4h) — Coesão + ritual de entrada**
+- Actividade curta outdoor (Snapshot Challenge ou treasure hunt lite)
+- Cerimónia de acolhimento com mochila / kit oficial (t-shirt, caderno, mapa cultural interno)
+- Foto de grupo oficial + partilha nas redes internas
 
 ## Equipamento necessário
 
 | Item | Quantidade | Reutilizável |
 |---|---:|---|
-| Djembes / tambores mão | 1 por pax | ✅ (aluguer ~10€/dia/instr) |
-| Percussão auxiliar (maracas, tamborins, agogôs) | Extras | ✅ |
-| Facilitador com formação | 1 | Externo — precisa parceria |
-| Colunas + microfone | Set | ✅ |
-| Almofadas/cadeiras sem braços | 1 por pax | ✅ |
+| Kit de acolhimento (mochila, t-shirt, caderno) | 1 por new hire | Consumível (parte do custo empresa) |
+| Objectos-âncora para storytelling cultural | Kit fixo | ✅ (uso repetido) |
+| Cartões cena Sala de Ensaio (versão soft) | Set 4-5 | ✅ |
+| Kit outdoor (Snapshot Challenge) | 1 | ✅ |
+| Certificados "Backpacker de {Empresa}" | 1 por pax | Consumível |
 
-**Custo material** ≈ 250€ (aluguer instrumentos para 20 pax). **Precisa parceria com percussionista certificado** (60-100€/hora facilitador).
+**Custo material** ≈ 80€ + kit da empresa (custo do cliente).
 
-## Fluxo
+## Fluxo (dia inteiro, 8h)
 
-| Fase | Tempo | Facilitador | Equipa |
+| Bloco | Fase | Tempo | Facilitador |
 |---|---|---|---|
-| Chegada + café | 10 min | Recebe | Chega |
-| Contexto + demo instrumento | 20 min | Toca demo + storytelling | Ouve |
-| Ritmo 1 (mão dominante) | 15 min | Ensina batida simples | Toca junto |
-| Ritmo 2 (mão auxiliar) | 15 min | Adiciona camada | Sobrepõe |
-| Improvisação livre | 20 min | Guia crescendo/decrescendo | Toca com autonomia |
-| Silêncio + reflexão | 10 min | Facilita momento | Sente |
-| Fecho + convívio | 20 min | Convida a partilhar sensação | Conversa livre |
+| Manhã | Boas-vindas CEO/People | 30 min | Enquadra |
+| Manhã | História em roda | 60 min | Facilita, entrega objectos-âncora |
+| Manhã | "Como resolvemos aqui" (cenas) | 90 min | Modera cenas de decisões típicas |
+| Manhã | Q&A com liderança | 30 min | Não modera; deixa fluir |
+| Almoço | Almoço com buddies veteranos | 60 min | Facilita mesas mistas |
+| Tarde | Actividade outdoor curta | 90 min | Coordena |
+| Tarde | Cerimónia + kit + certificado | 45 min | Chama nome a nome |
+| Tarde | Foto oficial + partilha | 30 min | Fotógrafo profissional |
+| Fecho | Debrief individual (opcional) | 15 min/pax | 1-1 rápido |
 
-## Facilitador — checklist
-- [ ] Parceria com percussionista profissional (~60-100€/h)
-- [ ] Alugar/comprar 30-40 instrumentos base
-- [ ] Storytelling preparado sobre origem cultural do ritmo
-- [ ] Espaço com boa acústica (sem eco excessivo)
-- [ ] Testar volume — não incomodar vizinhos
-- [ ] Convidar mais silêncios que ritmos (o valor está no contraste)
-- [ ] Vídeo profissional do momento cresce (entregável poderoso)
+## Facilitador - checklist antes do dia
+- [ ] Reunião com People Lead 2 semanas antes: objectivos culturais específicos
+- [ ] Lista de novos colaboradores com background (para personalizar)
+- [ ] Objectos-âncora curados (produto original, foto de fundação, prémio antigo)
+- [ ] 4-5 cenas "como resolvemos aqui" escritas com input da liderança
+- [ ] Buddies veteranos identificados e briefados
+- [ ] Kit de acolhimento preparado (empresa produz, facilitador confirma)
+- [ ] Fotógrafo confirmado
+- [ ] Plano B indoor completo (chuva) para tarde
 
 ## Brief para o cliente
-- **O que vive:** "Vão passar 90 minutos a tocar juntos, sem falar. Não precisam saber música. Vão descobrir que a vossa equipa consegue sincronizar-se de uma forma que uma reunião nunca permite. É difícil descrever — vive-se."
-- **O que traz:** roupa confortável, disposição para deixar o "profissional" à porta
-- **O que levam:** vídeo profissional 90-s do jam session, memória sensorial partilhada (super duradoura)
+- **O que vive:** "Os vossos novos colaboradores vão passar um dia inteiro a viver a cultura em vez de a ler. Vão sair conhecidos entre si, conhecidos pela liderança, e alinhados com o vosso jeito de resolver. Dia 1 ou 2 no papel, dia 30 na cabeça deles."
+- **O que traz:** roupa smart casual, disposição para se envolver, curiosidade sobre a empresa
+- **O que levam:** kit de acolhimento, foto oficial, acesso ao grupo interno, mapa cultural
 
 ## Follow-up
-- Vídeo profissional 90-s
-- Foto de grupo com instrumentos
-- Áudio raw do jam final (para partilhar interno)
-- Convite para 2ª sessão semestral (~40% clientes voltam)
+- Relatório qualitativo entregue à People Lead em 48h (energia observada, riscos de churn precoce, personas)
+- Fotos oficiais editadas (individuais + grupo)
+- Certificados PDF
+- Follow-up individual sugerido a 30 dias (empresa executa internamente)
+- **Óptimo upsell:** contrato anual (12 sessões/ano, uma por mês, ou cadência conforme volume de contratação)
 
 ## Riscos & mitigação
 
 | Risco | Mitigação |
 |---|---|
-| Alguém "não gosta de tambor" | Pode ficar em percussão auxiliar (maracas, agogôs) |
-| Volume incomoda vizinhos | Verificar local + horários |
-| Facilitador com pouca experiência | Só trabalhar com parceiros certificados |
-| Equipa fica embaraçada | Facilitador cria warm-up bom |
+| Poucos new hires no mês | Combinar 2 meses numa só sessão (empresa aceita) |
+| Liderança não aparece | Recusar sessão. É meio ponto sem eles. |
+| Cenas viram desconforto | Curadoria: só situações comuns, não polémicas |
+| New hires demasiado seniores | Adaptar cenas para nível estratégico; menos coesão outdoor, mais roundtable |
+| Empresa quer "só a manhã" | Preço reduzido 40%, mas perde-se o ritual |
 
 ## Adaptações
 
-- **Small team (15):** todos com djembe, mais aprofundamento em cada ritmo
-- **Grande grupo (60):** camadas complexas com mais percussão, mais teatral
-- **Outdoor:** hoguera ao pôr-do-sol + percussão (foto absurdamente boa)
-- **Wellbeing corporativo:** combinar com yoga/mindfulness antes/depois
-- **Fecho de ano:** combinar com jantar em quinta
+- **Empresa <10 pax new/mês:** sessão bimestral em vez de mensal
+- **Empresa distribuída:** híbrido, manhã por Zoom, tarde presencial em cidades-hub
+- **New hires todos remotos:** versão 4h por Zoom + kit enviado pelos CTT
+- **Empresa muito tech:** substituir cenas por "arquitectura de decisões técnicas" com CTO
+
+## Recurring revenue
+Vender como **contrato anual** (12 sessões, uma por mês, com pausa Agosto/Dezembro):
+- 10 × 800€ = 8.000€/ano líquido (a 20 new hires × 40€/pax)
+- 20% desconto anual = 6.400€/ano líquido
+- Ancorado no fluxo de contratação do cliente. Ganha em pipeline previsível.
 
 ## Notas de custos
-Preço-alvo: **~65-80€/pax**. Ticket alto justificado por: instrumentos, facilitador especializado, entregável vídeo profissional. **Vender como experiência premium.**
-
-## Parcerias-alvo
-
-- **Percussionista profissional:** Ricardo Nascimento (Leiria), Grupo Ciranda (Lisboa), África em Portugal (Coimbra)
-- **Quinta com espaço:** parceria com quintas de eventos Fórnea/Alcobaça
+Preço-alvo: **~40-50€/pax**. Ver \`../custos.md\`.
 `,
   },
   {
@@ -669,19 +706,19 @@ Preço-alvo: **~65-80€/pax**. Ticket alto justificado por: instrumentos, facil
     pricePerPaxMax: 70,
     priceTargetMin: 55,
     priceTargetMax: 70,
-    targetAudience: `marketing, criativos, tech, retalho — qualquer equipa que valorize output partilhável`,
+    targetAudience: `marketing, criativos, tech, retalho - qualquer equipa que valorize output partilhável`,
     sortOrder: 7,
     body: `# 🎬 Backpackers Studio
 > **Novidade 2026.** Em meio dia, cada equipa concebe, filma e edita um curta de 60-90 seg. Cerimónia final tipo Oscars. Vídeos ficam com a empresa.
 
 **Família:** 🏢 Hive (com filmagem outdoor)
 **Duração:** dia inteiro (5-6h) ou meio-dia intensivo (4h)
-**Participantes:** 12–36 (equipas de 4-6)
+**Participantes:** 12-36 (equipas de 4-6)
 **Local:** espaço com salas + zonas outdoor variadas (quinta com salão, edifício com jardim)
 **Estação:** todo o ano (chuva → variação estúdio)
-**Público-alvo:** marketing, criativos, tech, retalho — qualquer equipa que valorize output partilhável
+**Público-alvo:** marketing, criativos, tech, retalho - qualquer equipa que valorize output partilhável
 
-**Novidade — não estava no catálogo original.** Referência PT: Impakto oferece versões. Diferenciação: Backpackers usa **editores móveis (iPad Pro + LumaFusion)** — resultado em 90 min de edição, não em semanas.
+**Novidade - não estava no catálogo original.** Referência PT: Impakto oferece versões. Diferenciação: Backpackers usa **editores móveis (iPad Pro + LumaFusion)** - resultado em 90 min de edição, não em semanas.
 
 ## Objectivo pedagógico
 Criatividade sob restrição, planeamento colectivo, produção com deadline, storytelling. **Entregáveis muito partilháveis** (LinkedIn, comunicação interna, kick-offs).
@@ -696,7 +733,7 @@ Cada equipa recebe um brief criativo (5 opções à escolha): "curta sobre o val
 - "Uma paródia de anúncio publicitário sobre a vossa cultura"
 - "Um mini-documentário sobre a pessoa mais nova da vossa empresa"
 - "Um vídeo sobre 'coisas que ninguém ensina no primeiro dia'"
-- "Uma explicação criativa do que a empresa faz — para uma criança de 8 anos"
+- "Uma explicação criativa do que a empresa faz - para uma criança de 8 anos"
 
 ## Equipamento necessário
 
@@ -726,7 +763,7 @@ Cada equipa recebe um brief criativo (5 opções à escolha): "curta sobre o val
 | Cerimónia Oscars | 60 min | Anima como MC | Exibe + vota |
 | Prémios + fecho | 20 min | Anuncia | Celebra |
 
-## Facilitador — checklist
+## Facilitador - checklist
 - [ ] iPads Pro com LumaFusion instalado + carregado
 - [ ] Tripés + microfones testados
 - [ ] Cenografia / adereços preparados
@@ -790,15 +827,15 @@ Preço-alvo: **~55-70€/pax**. Ticket alto mas entrega concreta = fácil justif
 
 **Família:** 🏢 Hive (small-group premium)
 **Duração:** 3-4h (manhã ou tarde) ou dia inteiro (versão retreat curto)
-**Participantes:** 6–12 (rigoroso, mais dilui)
+**Participantes:** 6-12 (rigoroso, mais dilui)
 **Local:** sala especial (biblioteca, quinta, sala de arte), longe do escritório
 **Estação:** todo o ano
 **Público-alvo:** C-level, Board, Comité de gestão, Founders, Alto-potenciais
 
-**Novidade — não estava no catálogo original.** Reescrita da antiga "Journey Within" (que era vaga). Aqui é actividade **premium small-group**, ticket muito alto.
+**Novidade - não estava no catálogo original.** Reescrita da antiga "Journey Within" (que era vaga). Aqui é actividade **premium small-group**, ticket muito alto.
 
 ## Objectivo pedagógico
-Alinhamento estratégico, verdades não-ditas, decisões difíceis destravadas, coesão de topo. Diferente do Connect Circle (mais emocional) — aqui é **estratégico e decisional**.
+Alinhamento estratégico, verdades não-ditas, decisões difíceis destravadas, coesão de topo. Diferente do Connect Circle (mais emocional) - aqui é **estratégico e decisional**.
 
 ## O que a equipa vive
 Chegam a um espaço especial (não o escritório). Mesa redonda. Sem agenda projectada. Facilitador (senior, com credibilidade C-level) conduz **3-4 conversas encadeadas** que fazem emergir o não-dito. Cada conversa termina com **decisão ou compromisso escrito**.
@@ -816,7 +853,7 @@ Adaptar ao contexto do cliente. Sequência típica:
 
 | Item | Quantidade | Reutilizável |
 |---|---:|---|
-| Mesa redonda (biblioteca, quinta) | 1 | Externo — aluguer espaço |
+| Mesa redonda (biblioteca, quinta) | 1 | Externo - aluguer espaço |
 | Blocos moleskin personalizados | 1 por pax | Consumível (marca a experiência) |
 | Câmara para gravar áudio (apenas facilitador) | 1 | ✅ |
 | Objecto "condutor" (bússola madeira) | 1 | ✅ |
@@ -839,7 +876,7 @@ Adaptar ao contexto do cliente. Sequência típica:
 | Conversa 4 (compromissos) | 30 min | Escrita ao vivo | Compromete-se |
 | Fecho ritual | 15 min | Fecha simbolicamente | Sai transformada |
 
-## Facilitador — checklist
+## Facilitador - checklist
 - [ ] Facilitador com **experiência C-level real** (mínimo 10 anos gestão sénior + facilitação)
 - [ ] Pré-entrevista individual com cada participante (30 min cada, 1 sem antes)
 - [ ] Preparar mapa dos temas emergentes das pré-entrevistas
@@ -854,9 +891,9 @@ Adaptar ao contexto do cliente. Sequência típica:
 - **O que levam:** compromissos escritos com owners + prazos, relatório-síntese (2 páginas, confidencial) do facilitador
 
 ## Follow-up
-- **Relatório confidencial** (2 páginas) — temas emergentes, decisões tomadas, plano de execução
+- **Relatório confidencial** (2 páginas) - temas emergentes, decisões tomadas, plano de execução
 - Follow-up individual (1 chamada de 30 min por pessoa) 30 dias depois
-- **Convite retorno 90 dias** (~50% dos clientes contratam) — rever compromissos
+- **Convite retorno 90 dias** (~50% dos clientes contratam) - rever compromissos
 
 ## Riscos & mitigação
 
@@ -898,23 +935,23 @@ Este é o **produto mais alto ticket** do catálogo. Vender a Board / C-suite.
     body: `# 🌄 Caminho de Santiago (retreat 3-5 dias)
 > Retreat multi-dia num dos percursos mais históricos da Europa. A equipa caminha junta, dorme junta, celebra junta. É o **ticket mais alto e diferenciador** do catálogo.
 
-**Família:** 🌄 Multi-dia (Wild + Synergy híbrido)
+**Família:** 🌄 Retreats (Wild + Synergy híbrido)
 **Duração:** 3, 4 ou 5 dias
-**Participantes:** 4–20 (limite = logística de alojamento)
-**Local:** Portugal → Galiza (Caminho Português) — variantes: Central, Litoral, Espiritual
+**Participantes:** 4-20 (limite = logística de alojamento)
+**Local:** Portugal → Galiza (Caminho Português) - variantes: Central, Litoral, Espiritual
 **Estação:** ideal Abril-Junho / Setembro-Outubro (evitar Julho-Agosto por calor e multidão)
 **Público-alvo:** C-suite, equipas seniores, retreats anuais premium, celebrações de marco
 
 ## Referência do formato
-Modelo executado com **Grupo Metaseguros, Maio 2026** (3 dias, 6 pessoas — Padrón → Milladoiro → Santiago). Ver \`../cases/metaseguros-2026/\` para material real.
+Modelo executado com **Grupo Metaseguros, Maio 2026** (3 dias, 6 pessoas - Padrón → Milladoiro → Santiago). Ver \`../cases/metaseguros-2026/\` para material real.
 
 ## Objectivo pedagógico
-Coesão profunda (superação partilhada), reflexão estratégica ("vamos a caminhar 25 km — o que aparece?"), reset colectivo, marca-momento no ano da empresa.
+Coesão profunda (superação partilhada), reflexão estratégica ("vamos a caminhar 25 km - o que aparece?"), reset colectivo, marca-momento no ano da empresa.
 
 ## O que a equipa vive
 Não é férias. É retreat estruturado. Cada dia tem:
 - Caminhada (15-25 km, ritmo acessível)
-- **Momento de reflexão facilitada** (2 x 30 min por dia) — perguntas estruturadas ao longo do caminho
+- **Momento de reflexão facilitada** (2 x 30 min por dia) - perguntas estruturadas ao longo do caminho
 - Refeição partilhada
 - Momento de silêncio individual à noite
 
@@ -944,16 +981,16 @@ No fim: chegada simbólica à Praça do Obradoiro + Missa do Peregrino + jantar 
 
 **Preço-alvo final por pax:** 450-600€ (3 dias) → 900-1400€ (7 dias)
 
-## Fluxo típico — dia por dia (versão 3 dias)
+## Fluxo típico - dia por dia (versão 3 dias)
 
-### Dia 1 — chegada + kickoff
+### Dia 1 - chegada + kickoff
 
 - Manhã: viagem Lisboa → Padrón (6h)
 - Almoço em Padrón (Cocido gallego)
 - Tarde livre + reconhecimento local
-- Jantar de kickoff — facilitação: "porque estamos aqui?"
+- Jantar de kickoff - facilitação: "porque estamos aqui?"
 
-### Dia 2 — Padrón → Milladoiro (~24 km)
+### Dia 2 - Padrón → Milladoiro (~24 km)
 
 - 07h30 pequeno-almoço
 - 08h30 partida a pé, primeira etapa
@@ -962,10 +999,10 @@ No fim: chegada simbólica à Praça do Obradoiro + Missa do Peregrino + jantar 
 - 17h chegada a Milladoiro
 - Jantar + **momento reflexão facilitada:** "o que descobriu hoje sobre a nossa equipa?"
 
-### Dia 3 — Milladoiro → Santiago (~10 km) + chegada
+### Dia 3 - Milladoiro → Santiago (~10 km) + chegada
 
 - 08h partida
-- Chegada Praça do Obradoiro ~12h — **momento simbólico**
+- Chegada Praça do Obradoiro ~12h - **momento simbólico**
 - 12h30 Missa do Peregrino (opcional)
 - Almoço de celebração + entrega Compostela
 - Tarde livre em Santiago
@@ -982,7 +1019,7 @@ No fim: chegada simbólica à Praça do Obradoiro + Missa do Peregrino + jantar 
 - Kit médico completo + comunicações + GPS backup
 - Fotógrafo (opcional dia 2-3)
 
-## Facilitador — checklist antes do dia
+## Facilitador - checklist antes do dia
 - [ ] Confirmar todos os alojamentos (2-3 sem antes)
 - [ ] Comprar credenciais + carimbos
 - [ ] Confirmar transporte de bagagens (se aplicável)
@@ -1006,14 +1043,14 @@ No fim: chegada simbólica à Praça do Obradoiro + Missa do Peregrino + jantar 
   - Compostela (certificado oficial)
   - Kit foto profissional
   - Relatório de reflexão colectiva
-  - Memória sensorial partilhada — dura anos
+  - Memória sensorial partilhada - dura anos
 
 ## Follow-up
 - Álbum fotográfico premium (100+ fotos editadas)
-- Vídeo 3-4 minutos "highlights" — muito bom para comunicação da empresa
+- Vídeo 3-4 minutos "highlights" - muito bom para comunicação da empresa
 - Relatório de temas emergentes (2-3 páginas)
 - Certificados individuais
-- **Convite para retorno anual** — muitas empresas fazem isto tradição
+- **Convite para retorno anual** - muitas empresas fazem isto tradição
 
 ## Riscos & mitigação
 
@@ -1039,9 +1076,9 @@ Preço-alvo: **~450-600€/pax (3 dias)** → **~1200-1600€/pax (7 dias)**. **
 Ver detalhe cálculo em \`../custos.md\`.
 
 ## Documentos operacionais
-- \`../cases/metaseguros-2026/Caminho_Santiago_Plano_Final.docx\` — plano final entregue
-- \`../cases/metaseguros-2026/Pontecesures - Teo - Santiago.docx\` — variante etapa
-- \`../cases/metaseguros-2026/Backpackers_Caminho_Santiago_metaseguros_2026.docx\` — proposta original
+- \`../cases/metaseguros-2026/Caminho_Santiago_Plano_Final.docx\` - plano final entregue
+- \`../cases/metaseguros-2026/Pontecesures - Teo - Santiago.docx\` - variante etapa
+- \`../cases/metaseguros-2026/Backpackers_Caminho_Santiago_metaseguros_2026.docx\` - proposta original
 `,
   },
   {
@@ -1061,17 +1098,17 @@ Ver detalhe cálculo em \`../custos.md\`.
     body: `# 🌌 Backpackers Reboot
 > **Novidade 2026.** Retreat 24-48h "desintoxica digital" numa quinta rural. Sem WiFi. Sem escritório. Sem PowerPoint. Só a equipa, ritmo lento, e conversas que só aparecem quando o corpo abranda.
 
-**Família:** 🌄 Multi-dia
+**Família:** 🌄 Retreats
 **Duração:** 24h (1 noite) ou 48h (2 noites)
-**Participantes:** 6–20 (mais que isto perde intimidade)
+**Participantes:** 6-20 (mais que isto perde intimidade)
 **Local:** quinta rural com espaços amplos (Fórnea, Alcobaça, Alentejo, Serra da Estrela)
 **Estação:** ideal Setembro-Novembro / Fevereiro-Maio
 **Público-alvo:** C-suite, gestores stressed, startups em burnout, empresas pós-crise
 
-**Novidade — não estava no catálogo original.** Mercado quente pós-pandemia: procura por "desintoxica digital + coesão de equipa".
+**Novidade - não estava no catálogo original.** Mercado quente pós-pandemia: procura por "desintoxica digital + coesão de equipa".
 
 ## Objectivo pedagógico
-Reset colectivo, redescoberta de coesão em ambiente lento, alinhamento estratégico sem urgência, wellbeing profundo. **Diferente do Roundtable (mais estratégico)** — aqui a mudança acontece pelo tempo lento.
+Reset colectivo, redescoberta de coesão em ambiente lento, alinhamento estratégico sem urgência, wellbeing profundo. **Diferente do Roundtable (mais estratégico)** - aqui a mudança acontece pelo tempo lento.
 
 ## O que a equipa vive
 Chega à quinta 17h de sexta. Devolvem telemóveis à entrada (opcional, mas incentivado). Cada dia tem:
@@ -1082,7 +1119,7 @@ Chega à quinta 17h de sexta. Devolvem telemóveis à entrada (opcional, mas inc
 - Jantar em mesa comum
 - Fogo + conversa livre à noite
 
-Facilitador está presente mas invisível — o menos possível.
+Facilitador está presente mas invisível - o menos possível.
 
 ## Estrutura típica (48h)
 
@@ -1104,7 +1141,7 @@ Parcerias-alvo:
 |---|---:|---|
 | Alojamento (1 noite quarto duplo/individual) | 80-120€/pax | Depende do parceiro |
 | Refeições (3-4 refeições) | 25-40€/pax/refeição | Comida caseira local |
-| Facilitação (2 dias fundador) | 500-750€ total | +/– facilitador auxiliar |
+| Facilitação (2 dias fundador) | 500-750€ total | +/- facilitador auxiliar |
 | Transporte grupo | 50-100€/pax | Coche colectivo |
 | Material + kit peregrino digital detox | 30-50€/pax | Livro guia + caderno + kit |
 | Actividades (yoga, guia natureza) | Externo se aplicável | Parceria |
@@ -1113,12 +1150,12 @@ Parcerias-alvo:
 
 **Preço-alvo final por pax:** 300-450€ (24h) → 500-750€ (48h)
 
-## Fluxo — versão 24h (sexta 17h → sábado 17h)
+## Fluxo - versão 24h (sexta 17h → sábado 17h)
 
 ### Sexta
 
 - **17h** Chegada + check-in individual
-- **18h** Kit boas-vindas — livro + caderno + explicação regras (telemóvel opcional)
+- **18h** Kit boas-vindas - livro + caderno + explicação regras (telemóvel opcional)
 - **19h** Círculo de abertura (Connect Circle 60 min)
 - **20h30** Jantar em mesa comum
 - **22h** Fogo + conversa livre / silêncio
@@ -1129,7 +1166,7 @@ Parcerias-alvo:
 - **09h** Caminhada 90 min + reflexão facilitada
 - **11h** Livre / hamaca / livro
 - **12h30** Almoço
-- **14h** Dinâmica estruturada — 90 min (escolher: Canvas of Ideas OU Roundtable OU Corporate Roleplay leve)
+- **14h** Dinâmica estruturada - 90 min (escolher: Canvas of Ideas OU Roundtable OU Corporate Roleplay leve)
 - **16h** Círculo de encerramento
 - **17h** Regresso
 
@@ -1146,7 +1183,7 @@ Parcerias-alvo:
 - Instrutor yoga/mindfulness (opcional, parceria)
 - Kit médico + comunicações emergência
 
-## Facilitador — checklist antes do dia
+## Facilitador - checklist antes do dia
 - [ ] Confirmar quinta 4 sem antes
 - [ ] Kit boas-vindas preparado por pax
 - [ ] Roteiro de dinâmicas ajustado ao perfil da equipa (call 1 sem antes)
@@ -1157,7 +1194,7 @@ Parcerias-alvo:
 - [ ] Fotógrafo confirmado (2 momentos)
 
 ## Brief para o cliente (2 sem antes)
-- **O que vive:** "Vão parar durante 24 (ou 48) horas. Vão descobrir que a vossa equipa consegue estar junta sem projectar, sem responder emails, sem urgência. Vão sair diferentes — mais alinhados, mais leves."
+- **O que vive:** "Vão parar durante 24 (ou 48) horas. Vão descobrir que a vossa equipa consegue estar junta sem projectar, sem responder emails, sem urgência. Vão sair diferentes - mais alinhados, mais leves."
 - **O que traz:** roupa confortável + camadas, calçado prático, livro pessoal, disposição para desacelerar
 - **O que levam:** vídeo curto "moments" + fotos + insights escritos + compromissos individuais + memória sensorial
 
@@ -1165,8 +1202,8 @@ Parcerias-alvo:
 - Álbum fotográfico
 - Vídeo 90-s "the reset"
 - Relatório de temas emergentes
-- Convite para 90 dias depois — call de 30 min "estão a manter o ritmo?"
-- **Convite retorno anual** — ~60% clientes voltam
+- Convite para 90 dias depois - call de 30 min "estão a manter o ritmo?"
+- **Convite retorno anual** - ~60% clientes voltam
 
 ## Riscos & mitigação
 
@@ -1197,6 +1234,128 @@ Preço-alvo: **~300-450€/pax (24h)** → **~500-750€/pax (48h)**. Ticket alt
 `,
   },
   {
+    code: `multi-03-backpackers-retreat-day`,
+    name: `🌄 Backpackers Retreat Day`,
+    tagline: `Um dia inteiro fora do escritório, numa quinta parceira, com facilitação estruturada + almoço + reportagem + relatório. O meio-termo que faltava entre meio-dia Hive e retreat 24-48h.`,
+    family: "multi",
+    durationLabel: `1 dia (8-10h)`,
+    paxMin: 8,
+    paxMax: 30,
+    pricePerPaxMin: 90,
+    pricePerPaxMax: 120,
+    priceTargetMin: 90,
+    priceTargetMax: 120,
+    targetAudience: `empresa com budget e vontade mas sem 2-3 dias de espaço na agenda; equipas de liderança; retiros de planeamento estratégico anual`,
+    sortOrder: 3,
+    body: `# 🌄 Backpackers Retreat Day
+> Um dia inteiro fora do escritório, numa quinta parceira, com facilitação estruturada + almoço + reportagem + relatório. O meio-termo que faltava entre meio-dia Hive e retreat 24-48h.
+
+**Família:** 🌄 Retreats
+**Duração:** 1 dia (8-10h)
+**Participantes:** 8-30
+**Local:** quinta parceira em Leiria/Batalha/Ourém (a fechar), ou espaço equivalente até 40 min do escritório do cliente
+**Estação:** todo o ano
+**Público-alvo:** empresa com budget e vontade mas sem 2-3 dias de espaço na agenda; equipas de liderança; retiros de planeamento estratégico anual
+
+**Novo em 2026.** Preenche gap óbvio entre meio-dia (parece pouco) e retreat 24h (parece demais). Muitos "não" que hoje recebemos são por causa deste gap.
+
+## Objectivo pedagógico
+Espaço mental fora da rotina + facilitação estruturada em bloco longo o suficiente para chegar a insights reais. Combina o efeito "sair do escritório" do retreat com a viabilidade logística do team building normal.
+
+## O que a equipa vive
+**Manhã (4h) — bloco estratégico**
+- Chegada + café + walk-and-talk (30 min a passear pela quinta)
+- Bloco facilitado 3h: escolha do cliente entre 4 templates ("visão + estratégia", "diagnóstico de equipa via TRAIL", "resolução de conflito activo", "kickoff anual expandido")
+
+**Almoço (90 min) — quinta**
+- Almoço na quinta com produtos locais
+- Conversa livre, energia baixa propositada
+
+**Tarde (3h) — bloco integrador**
+- Actividade de coesão outdoor (mini treasure hunt na quinta ou Trials-lite)
+- Momento de fecho colectivo em roda
+- Foto oficial + certificado simbólico
+
+## Equipamento necessário
+
+| Item | Quantidade | Reutilizável |
+|---|---:|---|
+| Quinta parceira (aluguer espaço) | 1 | Fornecedor |
+| Almoço para todos | 45€/pax | Fornecedor |
+| Materiais dependendo do template escolhido (post-its, boards, cartas TRAIL, etc.) | Kit | ✅ |
+| Kit outdoor (mapa, enigmas para tarde) | 1 | ✅ |
+| Fotógrafo profissional 4h | 1 | Freelancer |
+| Certificado "Retreat Day {Empresa}" | 1 por pax | Consumível |
+
+**Custo material** ≈ 100€ + almoço a 45€/pax.
+
+## Fluxo (1 dia, 8-9h)
+
+| Fase | Tempo | Facilitador | Equipa |
+|---|---|---|---|
+| Chegada + café + walk | 45 min | Recepção informal | Descontrai |
+| Bloco estratégico (template escolhido) | 3h | Facilita profundamente | Trabalha |
+| Almoço na quinta | 90 min | Solta agenda | Come e conversa |
+| Actividade de coesão outdoor | 2h | Coordena | Explora, colabora |
+| Fecho em roda + partilha | 45 min | Facilita cada pessoa a dizer uma frase | Sintetiza |
+| Foto oficial + certificado | 30 min | Fecho formal | Recebe |
+
+## 4 templates do bloco estratégico
+
+| Template | Uso | Quando |
+|---|---|---|
+| **Visão + estratégia anual** | Definir/rever North Star + 3 prioridades | Início ou fim de ano |
+| **Diagnóstico via TRAIL** | Perfis TRAIL + mapa colectivo | Equipa nova ou pós-fusão |
+| **Resolução de conflito activo** | 2 grupos com fricção reconhecida | Pós-tensão declarada |
+| **Kickoff anual expandido** | Fecho ano N + arranque ano N+1 | Dezembro / Janeiro |
+
+Cliente escolhe no diagnóstico. Facilitador prepara materiais específicos.
+
+## Facilitador - checklist antes do dia
+- [ ] Confirmar reserva quinta 4 semanas antes
+- [ ] Reunião com cliente 2 semanas antes: escolha do template + dinâmicas específicas
+- [ ] Preparar materiais do template escolhido
+- [ ] Confirmar almoço com fornecedor (dietas específicas recolhidas)
+- [ ] Reconhecimento da quinta (2 dias antes)
+- [ ] Kit outdoor testado
+- [ ] Fotógrafo confirmado + brief
+- [ ] Plano B indoor completo (a quinta tem espaço interior sempre)
+
+## Brief para o cliente
+- **O que vive:** "Um dia fora, numa quinta a 40 minutos daí. Manhã intensa com facilitação, almoço bom, tarde a caminhar e a fechar. Sai às 08h30, está de volta às 18h. Sem noite, sem alojamento, sem o pesadelo logístico de um retreat de 2 dias."
+- **O que traz:** roupa confortável em camadas; calçado bom para caminhar; medicação/dietas específicas (avisar antes)
+- **O que levam:** foto oficial + certificado + relatório específico do template escolhido + fotografia extra
+
+## Follow-up
+- Relatório específico do template escolhido (3-5 páginas) em 5 dias
+- 20 fotos editadas
+- Vídeo curto 60s (opcional add-on 250€)
+- Convite para retornar em 12 meses
+
+## Riscos & mitigação
+
+| Risco | Mitigação |
+|---|---|
+| Quinta parceira não disponível | Ter 3 alternativas testadas no raio de 60 min de Leiria |
+| Almoço mau | Fornecedor testado, provar antes; nunca improvisar |
+| Chuva forte | Quinta com espaço interior obrigatoriamente |
+| Template errado escolhido | Diagnóstico bem feito com cliente 2 semanas antes |
+| Cliente quer só 4h | Vender como Kickoff, não Retreat Day |
+
+## Adaptações
+
+- **Pequeno grupo (8-12):** template focado + 1 facilitador só + almoço mais íntimo
+- **Grande grupo (30):** 2 facilitadores, actividade tarde em 3 sub-equipas paralelas
+- **Sem quinta parceira:** fazer versão urbana num espaço-evento (perde-se metade do valor; desaconselhado)
+- **Cliente C-level (5-8 pax):** transformar em versão premium Roundtable + almoço executivo, 200€/pax
+
+## Notas de custos
+Preço-alvo: **~90-120€/pax**. Ticket médio 1.800-3.600€ por evento. Ver \`../custos.md\`.
+
+**Dependência crítica:** fechar parceria com 1 quinta base em Leiria/Batalha antes de vender activamente. Sem quinta, o formato não escala com margem.
+`,
+  },
+  {
     code: `wild-01-treasure-hunters`,
     name: `🔍 Treasure Hunters`,
     tagline: `Uma caça ao tesouro em terreno real. A equipa lê o mapa, decide o rumo, resolve os enigmas e chega à recompensa.`,
@@ -1208,17 +1367,17 @@ Preço-alvo: **~300-450€/pax (24h)** → **~500-750€/pax (48h)**. Ticket alt
     pricePerPaxMax: 40,
     priceTargetMin: 35,
     priceTargetMax: 40,
-    targetAudience: `equipa de vendas, comercial, operações — todos os níveis`,
+    targetAudience: `equipa de vendas, comercial, operações - todos os níveis`,
     sortOrder: 1,
     body: `# 🔍 Treasure Hunters
 > Uma caça ao tesouro em terreno real. A equipa lê o mapa, decide o rumo, resolve os enigmas e chega à recompensa.
 
 **Família:** 🌿 Wild
 **Duração:** meio-dia (3-4h de actividade)
-**Participantes:** 10–40 (equipas de 5-6)
+**Participantes:** 10-40 (equipas de 5-6)
 **Local:** trilhos + zona intermédia sem grande desnível (Fórnea, Monte Real, Mata Nacional de Leiria)
 **Estação:** todo o ano (com adaptação para chuva)
-**Público-alvo:** equipa de vendas, comercial, operações — todos os níveis
+**Público-alvo:** equipa de vendas, comercial, operações - todos os níveis
 
 ## Objectivo pedagógico
 Trabalhar raciocínio lógico sob pressão, colaboração entre membros com skills diferentes, e liderança emergente (não hierárquica). O grupo tem de decidir rapidamente quem lê o mapa, quem interpreta o enigma, quem se lembra do detalhe visto ao KM 2.
@@ -1251,7 +1410,7 @@ Recebem uma mochila com mapa em papel, bússola, folha de enigmas e cartão de p
 | Convergência | 15 min | Chama todos ao ponto final | Chega, senta, respira |
 | Debrief + tesouro | 30 min | Facilita reflexão + entrega prémios | Partilha, come, ri |
 
-## Facilitador — checklist antes do dia
+## Facilitador - checklist antes do dia
 - [ ] Fazer reconhecimento do percurso (2 dias antes) e confirmar acessos
 - [ ] Testar todos os enigmas com uma pessoa externa
 - [ ] Verificar meteorologia + ter plano B indoor
@@ -1295,103 +1454,6 @@ Preço-alvo: **~35-40€/pax**. Ver detalhe em [\`../custos.md\`](../custos.md).
 `,
   },
   {
-    code: `wild-02-pathfinder-escape`,
-    name: `🗺 Pathfinder Escape Quest`,
-    tagline: `O escape room chegou à floresta. A equipa está "presa" num cenário — só sai se resolver todos os desafios em 90 minutos.`,
-    family: "wild",
-    durationLabel: `meio-dia (3h de actividade + debrief)`,
-    paxMin: 8,
-    paxMax: 24,
-    pricePerPaxMin: 40,
-    pricePerPaxMax: 45,
-    priceTargetMin: 40,
-    priceTargetMax: 45,
-    targetAudience: `equipas de desenvolvimento de produto, gestão de projecto, liderança emergente`,
-    sortOrder: 2,
-    body: `# 🗺 Pathfinder Escape Quest
-> O escape room chegou à floresta. A equipa está "presa" num cenário — só sai se resolver todos os desafios em 90 minutos.
-
-**Família:** 🌿 Wild
-**Duração:** meio-dia (3h de actividade + debrief)
-**Participantes:** 8–24 (equipas de 4-6)
-**Local:** clareira delimitada (Fórnea, Monte Real, Mata Nacional) — precisa de ~500m² isolados
-**Estação:** todo o ano (com adaptação chuva)
-**Público-alvo:** equipas de desenvolvimento de produto, gestão de projecto, liderança emergente
-
-## Objectivo pedagógico
-Liderança, planeamento sob restrição de tempo, resolução de problemas com informação incompleta. Diferente do Treasure Hunters — aqui o cenário é fechado e o tempo é o inimigo declarado.
-
-## O que a equipa vive
-Cada equipa recebe uma cena inicial ("estão perdidos após uma expedição — o guia desapareceu, e há indícios de que uma tempestade se aproxima"). Encontram 4-6 puzzles espalhados no cenário. Cada resolvido dá pista para o seguinte. O último desbloqueia o "resgate" (símbolo: bússola do guia perdido).
-
-Os puzzles combinam:
-- **Físicos** (cordas, nós, torre de equilíbrio)
-- **Lógicos** (código numérico, sequência)
-- **Cooperativos** (só resolvem se 4 pessoas fizerem algo simultâneo)
-
-## Equipamento necessário
-
-| Item | Quantidade | Reutilizável |
-|---|---:|---|
-| Kit escape room outdoor (caixas com cadeados) | 4-6 por equipa | ✅ |
-| Cadeados de combinação (numéricos + letras) | 6 por equipa | ✅ |
-| Cordas + nós de referência | 3 por equipa | ✅ |
-| Bússola simbólica final | 1 por equipa | ✅ |
-| Cenografia (fita fluorescente, pistas visuais) | Set | Reutilizável parcial |
-| Timer visível (grande, ao ar livre) | 1 | ✅ |
-| Relógio + walkie-talkies | Set | ✅ |
-
-**Custo material** ≈ 90€. Kit inicial custa ~500€, amortizado em ~10 eventos.
-
-## Fluxo
-
-| Fase | Tempo | Facilitador | Equipa |
-|---|---|---|---|
-| Brief cenográfico | 20 min | Conta história, mostra timer | Escuta, alinha equipa |
-| Puzzle 1 (fácil, orientador) | 15 min | Guia se necessário | Aprende regras |
-| Puzzles 2-5 | 60 min | Circula, tira fotos | Resolve, delega, comunica |
-| Puzzle final cooperativo | 15 min | Cronometra visível | Coordena todos |
-| Debrief liderança | 30 min | Facilita: quem liderou? como? | Reflecte |
-| Snack + fotos | 15 min | Convive | Descomprime |
-
-## Facilitador — checklist
-- [ ] Testar TODOS os puzzles com equipa externa (bugs matam a experiência)
-- [ ] Preparar 2-3 dicas escondidas para dar em caso de bloqueio prolongado
-- [ ] Cronómetro sempre visível (aumenta tensão)
-- [ ] Não interromper puzzle a não ser que equipa esteja há >15 min sem progresso
-- [ ] Fotografar momentos de "click" (quando puzzle é resolvido)
-- [ ] Ter kit de reset rápido caso equipa avance rápido demais
-
-## Brief para o cliente
-- **O que vive:** "Vão viver 90 minutos de tensão colaborativa. Vão descobrir quem lidera bem sob pressão, quem propõe soluções cedo, quem confirma antes de agir. Não há prémio individual — só a equipa toda 'sai' ou fica."
-- **O que traz:** roupa outdoor confortável, calçado próprio para terreno irregular
-- **O que levam:** vídeo curto editado, relatório de dinâmicas de liderança observadas, fotos
-
-## Follow-up
-- Envio de 10-15 fotos editadas em 48h
-- **Relatório de liderança** (2 páginas) identificando padrões: quem propôs primeiro, quem consolidou consenso, quem executou. Muito útil para o RH em promoções/rotações.
-- Call de 30 min opcional para discutir o mapa de liderança
-
-## Riscos & mitigação
-
-| Risco | Mitigação |
-|---|---|
-| Puzzle bugado | Sempre testado + facilitador tem key master |
-| Equipa fica frustrada | Dica silenciosa aos 15 min de bloqueio |
-| Tempo esgota sem resolver | Extensão de 15 min + prémio de participação (evita ferir moral) |
-| Chuva | Cenário alternativo em telheiro/pavilhão |
-
-## Adaptações
-
-- **Pequenos grupos (6-8):** 1 equipa, versão mais complexa (6 puzzles vs 4)
-- **Grandes grupos (24+):** paralelismo de 4 equipas em 4 cenários diferentes
-- **Startup tech:** puzzles com programação/código (parceria com dev freelance)
-
-## Notas de custos
-Preço-alvo: **~40-45€/pax**. Kit inicial 500€ amortizado em 8-10 eventos.
-`,
-  },
-  {
     code: `wild-03-snapshot-challenge`,
     name: `📸 Snapshot Challenge`,
     tagline: `A equipa tem 2 horas e 8 briefs criativos. Cada equipa entrega 8 fotos que contam uma história.`,
@@ -1403,28 +1465,28 @@ Preço-alvo: **~40-45€/pax**. Kit inicial 500€ amortizado em 8-10 eventos.
     pricePerPaxMax: 35,
     priceTargetMin: 30,
     priceTargetMax: 35,
-    targetAudience: `marketing, criativos, comercial, RH — quem quiser criatividade`,
+    targetAudience: `marketing, criativos, comercial, RH - quem quiser criatividade`,
     sortOrder: 3,
     body: `# 📸 Snapshot Challenge
 > A equipa tem 2 horas e 8 briefs criativos. Cada equipa entrega 8 fotos que contam uma história.
 
 **Família:** 🌿 Wild (mas indoor-adaptável)
 **Duração:** meio-dia (2-3h + curadoria colectiva)
-**Participantes:** 8–40 (equipas de 4-6)
+**Participantes:** 8-40 (equipas de 4-6)
 **Local:** centro urbano ou natureza (Leiria centro, Fórnea, Monte Real)
 **Estação:** todo o ano (chuva torna experiência mais interessante)
-**Público-alvo:** marketing, criativos, comercial, RH — quem quiser criatividade
+**Público-alvo:** marketing, criativos, comercial, RH - quem quiser criatividade
 
 ## Objectivo pedagógico
 Criatividade sob restrição (brief fechado, tempo limitado), comunicação visual, decisões colectivas rápidas ("qual das 15 fotos submetemos?").
 
 ## O que a equipa vive
-Recebem 8 briefs de fotografia — não literais, mais tipo:
+Recebem 8 briefs de fotografia - não literais, mais tipo:
 - "Uma foto que mostre coragem"
 - "Uma foto que soa a manhã de segunda"
 - "Uma foto que a mãe do director gostaria"
 
-Só usam smartphones. Voltam ao ponto de convergência ao fim de 2h com **as suas 8 melhores**. Curadoria colectiva final — cada equipa apresenta, votam em júri cego.
+Só usam smartphones. Voltam ao ponto de convergência ao fim de 2h com **as suas 8 melhores**. Curadoria colectiva final - cada equipa apresenta, votam em júri cego.
 
 ## Equipamento necessário
 
@@ -1448,7 +1510,7 @@ Só usam smartphones. Voltam ao ponto de convergência ao fim de 2h com **as sua
 | Curadoria colectiva | 45 min | Projecta, facilita | Comenta, defende |
 | Votação + prémio | 15 min | Anuncia júri | Vota, celebra |
 
-## Facilitador — checklist
+## Facilitador - checklist
 - [ ] Testar upload de fotos com 1 pessoa antes do evento
 - [ ] Ter power banks para telemóveis (equipa muitas vezes descarrega)
 - [ ] Projector + tela testados
@@ -1457,7 +1519,7 @@ Só usam smartphones. Voltam ao ponto de convergência ao fim de 2h com **as sua
 - [ ] Sequência de vídeo montada em 24h com melhores momentos
 
 ## Brief para o cliente
-- **O que vive:** "Vão andar 2h como turistas na vossa cidade — mas com cabeça de artista. A criatividade vai emergir da limitação e do tempo."
+- **O que vive:** "Vão andar 2h como turistas na vossa cidade - mas com cabeça de artista. A criatividade vai emergir da limitação e do tempo."
 - **O que traz:** smartphone carregado, ténis confortáveis, uma vontade de brincar
 - **O que levam:** apresentação das melhores fotos em vídeo montado, direitos das fotos para uso interno da empresa
 
@@ -1465,13 +1527,13 @@ Só usam smartphones. Voltam ao ponto de convergência ao fim de 2h com **as sua
 - Vídeo montado 90-segundos das melhores fotos + música (entrega 48h)
 - Álbum online partilhado (todas as fotos)
 - Emprestar 3-5 fotos para site/comunicação da empresa (com créditos)
-- Post LinkedIn conjunto (Backpackers + empresa) — se autorização
+- Post LinkedIn conjunto (Backpackers + empresa) - se autorização
 
 ## Riscos & mitigação
 
 | Risco | Mitigação |
 |---|---|
-| Chuva forte | Interior — usa museu/edifícios/café |
+| Chuva forte | Interior - usa museu/edifícios/café |
 | Alguém sem smartphone | Ter 1-2 câmaras de reserva |
 | Fotos má qualidade / má-fé | Julgamento cego + rebranding de critérios |
 | Fotos com pessoas estranhas sem autorização | Brief inclui "só fotografar coisas ou pessoas da equipa" |
@@ -1480,121 +1542,17 @@ Só usam smartphones. Voltam ao ponto de convergência ao fim de 2h com **as sua
 
 - **Pequenos grupos (8-10):** 2 equipas, briefs mais exigentes
 - **Grandes grupos (30+):** 6 equipas, mais votação, prémios por categoria
-- **Distribuído / remoto:** equipas em cidades diferentes, tudo online — óptimo para equipa multi-country
+- **Distribuído / remoto:** equipas em cidades diferentes, tudo online - óptimo para equipa multi-country
 - **Combinar com jantar:** curadoria durante jantar informal
 
 ## Notas de custos
-Preço-alvo: **~30-35€/pax**. Actividade mais barata a produzir — bom entry-level para empresas céticas.
-`,
-  },
-  {
-    code: `wild-04-mission-green`,
-    name: `♻️ Mission Green`,
-    tagline: `Voluntariado outdoor com equipa. Meia manhã de limpeza + plantação numa zona ambiental + reflexão colectiva. Fica no CV da empresa. Fica na cabeça da equipa.`,
-    family: "wild",
-    durationLabel: `meio-dia (3-4h)`,
-    paxMin: 15,
-    paxMax: 60,
-    pricePerPaxMin: null,
-    pricePerPaxMax: null,
-    priceTargetMin: 40,
-    priceTargetMax: 50,
-    targetAudience: `empresas em fase de comunicação ESG, seguros, imobiliário, retalho — quem quer história para o relatório de sustentabilidade`,
-    sortOrder: 4,
-    body: `# ♻️ Mission Green
-> Voluntariado outdoor com equipa. Meia manhã de limpeza + plantação numa zona ambiental + reflexão colectiva. Fica no CV da empresa. Fica na cabeça da equipa.
-
-**Família:** 🌿 Wild (ESG-driven)
-**Duração:** meio-dia (3-4h)
-**Participantes:** 15–60 (a partir de 30, dois facilitadores)
-**Local:** zona ambiental parceira (Mata Nacional Leiria, Serra d'Aire, praia local)
-**Estação:** ideal Setembro-Novembro (plantação) ou Março-Maio (limpeza pós-Inverno)
-**Público-alvo:** empresas em fase de comunicação ESG, seguros, imobiliário, retalho — quem quer história para o relatório de sustentabilidade
-
-## Objectivo pedagógico
-Responsabilidade social + trabalho em equipa + ligação a algo maior que a empresa. Marca a equipa emocionalmente e cria história partilhada.
-
-## O que a equipa vive
-Chegam ao terreno (parceria com ONG ou câmara). Recebem kit de limpeza/plantação. Fazem-no juntos, em turnos rotativos (algumas equipas plantam enquanto outras limpam, roda). No fim, ponto de reflexão colectiva ("o que fizemos hoje? o que fica?") e certificado individual + placa na zona plantada com nome da empresa.
-
-## Equipamento necessário
-
-| Item | Quantidade | Reutilizável |
-|---|---:|---|
-| Luvas trabalho (par por pax) | ~30 | Consumível |
-| Sacos lixo grandes | 10-20 | Consumível |
-| Ferramenta plantação (enxada, pá pequena) | 10 | ✅ |
-| Árvores/plantas autóctones | 30-100 | Consumível |
-| Placa comemorativa | 1 | Cenário |
-| Certificados personalizados | 1 por pax | Consumível |
-| Kit primeiros socorros | 1 | ✅ |
-| Merch (opcional): t-shirts recicladas | Por pax | Consumível |
-
-**Custo material** ≈ 80€ + doação da empresa (~200-500€ para plantas + causa)
-
-## Fluxo
-
-| Fase | Tempo | Facilitador | Equipa |
-|---|---|---|---|
-| Contexto + brief | 20 min | Explica porque este sítio | Escuta contexto |
-| Divisão de tarefas | 10 min | Distribui equipas | Alinha internamente |
-| Trabalho | 2h | Coordena rotações | Executa |
-| Ponto reflexão | 20 min | Facilita conversa circular | Partilha |
-| Certificação | 15 min | Entrega certificados | Fotografa-se |
-| Snack/piquenique | 30 min | Convive | Descontrai |
-
-## Facilitador — checklist
-- [ ] Confirmar parceria com ONG/câmara 4 semanas antes
-- [ ] Autorização escrita para trabalhar no terreno
-- [ ] Reconhecer riscos (buracos, ninhos, encostas)
-- [ ] Ter plano de emergência com INEM local
-- [ ] Certificados prontos com nome de cada pessoa
-- [ ] Placa comemorativa gravada antes
-- [ ] Ter fotógrafo profissional (foto vale ouro para comunicação ESG do cliente)
-
-## Brief para o cliente
-- **O que vive:** "Vão levantar a mão suja durante meia manhã. Vão ver o resultado no fim. Não é um team building — é um contributo. É por isso que fica."
-- **O que traz:** roupa velha, calçado outdoor, protector solar/chapéu
-- **O que levam:** certificado individual, foto profissional da placa comemorativa da vossa empresa no terreno, direito de comunicar como projecto ESG
-
-## Follow-up
-- Vídeo "before/after" da zona (curto, 60s) — óptimo para comunicação
-- Certificados individuais em PDF de alta resolução
-- Foto profissional da placa comemorativa
-- Reportagem escrita 2 páginas para relatório sustentabilidade da empresa
-- Visita opcional aos 6 meses para ver o crescimento
-
-## Riscos & mitigação
-
-| Risco | Mitigação |
-|---|---|
-| Chuva | Reschedule (não fazer plantação em terreno saturado) |
-| Lesão pequena | Kit + luvas + supervisão |
-| Zona não preparada | Reconhecimento 1 semana antes |
-| Equipa céptica sobre "esforço em vez de diversão" | Facilitador enquadra bem no início ("hoje construímos algo") |
-
-## Adaptações
-
-- **Pequenos grupos (15):** foco em plantação intensiva (~30 árvores)
-- **Grandes grupos (60+):** dividir em 3 frentes (plantação + limpeza + inventário biodiversidade)
-- **Cidade em vez de natureza:** limpeza de praia ou hortas urbanas
-- **Empresa quer valor de comunicação alto:** dobrar tempo com jornalista + comunicação PR incluída
-
-## Parceiros a cultivar
-- Cáritas Leiria
-- ICNF (Instituto Conservação da Natureza)
-- ADAI (Associação Defesa Ambiente Interior)
-- Câmara Municipal Leiria (Espaço Ambiente)
-- Turismo de Leiria (co-branding)
-
-## Notas de custos
-Preço-alvo: **~40-50€/pax + doação da empresa**. A doação é chave — a empresa quer sentir que está a contribuir, não a "pagar diversão".
+Preço-alvo: **~30-35€/pax**. Actividade mais barata a produzir - bom entry-level para empresas céticas.
 `,
   },
   {
     code: `wild-05-mystery-scenario`,
     name: `🎭 Mystery Scenario`,
-    tagline: `Um mistério guiado num cenário real — a trilha perdida, o expresso nocturno, o caso arquivado. A equipa é o detective.`,
+    tagline: `Um mistério guiado num cenário real - a trilha perdida, o expresso nocturno, o caso arquivado. A equipa é o detective.`,
     family: "wild",
     durationLabel: `meio-dia a dia inteiro (4-6h)`,
     paxMin: 10,
@@ -1603,17 +1561,17 @@ Preço-alvo: **~40-50€/pax + doação da empresa**. A doação é chave — a 
     pricePerPaxMax: 55,
     priceTargetMin: 50,
     priceTargetMax: 55,
-    targetAudience: `equipas comerciais, jurídicas, consultoria, C-level — qualquer equipa cujo trabalho é resolver problemas ambíguos`,
+    targetAudience: `equipas comerciais, jurídicas, consultoria, C-level - qualquer equipa cujo trabalho é resolver problemas ambíguos`,
     sortOrder: 5,
     body: `# 🎭 Mystery Scenario
-> Um mistério guiado num cenário real — a trilha perdida, o expresso nocturno, o caso arquivado. A equipa é o detective.
+> Um mistério guiado num cenário real - a trilha perdida, o expresso nocturno, o caso arquivado. A equipa é o detective.
 
 **Família:** 🌿 Wild (com variante Hive)
 **Duração:** meio-dia a dia inteiro (4-6h)
-**Participantes:** 10–30 (equipas de 5-6)
+**Participantes:** 10-30 (equipas de 5-6)
 **Local:** trilha + zona urbana (Leiria) ou espaço fechado (variante Hive)
 **Estação:** todo o ano
-**Público-alvo:** equipas comerciais, jurídicas, consultoria, C-level — qualquer equipa cujo trabalho é resolver problemas ambíguos
+**Público-alvo:** equipas comerciais, jurídicas, consultoria, C-level - qualquer equipa cujo trabalho é resolver problemas ambíguos
 
 ## Objectivo pedagógico
 Pensamento crítico com informação incompleta, questionamento de premissas, colaboração inter-departamental (cada pessoa vê pistas diferentes por skill).
@@ -1625,9 +1583,9 @@ Chegam a um cenário com uma história misteriosa em curso. Recebem dossier inic
 
 Em \`../scripts-misterio/\`:
 
-1. **Mistério na Trilha Perdida (v1)** — grupo desaparecido em trilho de montanha nos anos 80, cenário para Fórnea/Monte Real
-2. **Mistério na Trilha Perdida (v2)** — variação mais curta, adaptada a hora e meia
-3. **Mistério no Expresso Nocturno** — assassinato num comboio, cenário indoor (versão Hive)
+1. **Mistério na Trilha Perdida (v1)** - grupo desaparecido em trilho de montanha nos anos 80, cenário para Fórnea/Monte Real
+2. **Mistério na Trilha Perdida (v2)** - variação mais curta, adaptada a hora e meia
+3. **Mistério no Expresso Nocturno** - assassinato num comboio, cenário indoor (versão Hive)
 
 **Vantagem competitiva:** os guiões já existem em papel. Nenhum concorrente PT tem isto pronto. É diferenciador imediato.
 
@@ -1655,7 +1613,7 @@ Em \`../scripts-misterio/\`:
 | Apresentações | 45 min | Cronometra 8 min por equipa | Apresenta com convicção |
 | Revelação + prémios | 20 min | Revela verdade | Vibra ou lamenta |
 
-## Facilitador — checklist
+## Facilitador - checklist
 - [ ] Estudar guião completo (facilitador é actor durante 30 min)
 - [ ] Preparar 3-4 pistas de "resgate" (para dar em segredo se equipa bloqueada)
 - [ ] Testar timing com uma equipa externa
@@ -1664,14 +1622,14 @@ Em \`../scripts-misterio/\`:
 - [ ] Ensaiar bem o momento da revelação (deve ser dramático)
 
 ## Brief para o cliente
-- **O que vive:** "Vão viver uma história — não é actividade. Cada pessoa vai ter uma peça do puzzle, sem saber. Só quem falar bem, ouvir bem, e desafiar hipóteses, chega à verdade."
+- **O que vive:** "Vão viver uma história - não é actividade. Cada pessoa vai ter uma peça do puzzle, sem saber. Só quem falar bem, ouvir bem, e desafiar hipóteses, chega à verdade."
 - **O que traz:** roupa outdoor (se Wild) ou smart casual (se Hive), curiosidade
 - **O que levam:** vídeo de reveal, fotos "detective mode", relatório de dinâmicas de investigação observadas
 
 ## Follow-up
 - Vídeo 90-s do dia editado como trailer de série detective
 - Fotos "cinemáticas" em 48h
-- **Relatório de pensamento crítico** — 3 páginas identificando: quem propôs hipóteses cedo, quem questionou premissas, quem consolidou o "case final"
+- **Relatório de pensamento crítico** - 3 páginas identificando: quem propôs hipóteses cedo, quem questionou premissas, quem consolidou o "case final"
 - Convite para call de discussão
 
 ## Riscos & mitigação
@@ -1680,7 +1638,7 @@ Em \`../scripts-misterio/\`:
 |---|---|
 | Equipa chega à verdade cedo demais | Facilitador esconde a última pista mais tempo |
 | Equipa perde-se no cenário | Pistas 2 e 5 têm mapa a esclarecer |
-| Alguém não gosta de "acting" | Nunca pedir para representar — só para investigar |
+| Alguém não gosta de "acting" | Nunca pedir para representar - só para investigar |
 | Cenário muito complexo | Simplificar dossier para 6 documentos em vez de 12 |
 
 ## Adaptações
@@ -1713,7 +1671,7 @@ Preço-alvo: **~50-55€/pax**. Custo de preparação maior compensado por reuti
 
 **Família:** 🌿 Wild (com adaptação Hive)
 **Duração:** meio-dia (3-4h)
-**Participantes:** 12–30 (equipas de 4-6)
+**Participantes:** 12-30 (equipas de 4-6)
 **Local:** outdoor com espaço variado (jardim quinta, praia, terreno urbano)
 **Estação:** todo o ano
 **Público-alvo:** equipas jovens, empresas com forte cultura interna, celebrações de aniversário
@@ -1731,7 +1689,7 @@ Estilo baseado no show inglês *Taskmaster*, adaptado para PME PT.
 ## Exemplos de tarefas
 
 - "Coloca o maior objecto redondo que encontrares dentro deste anel de 20cm" (limites de tempo + interpretação criativa)
-- "Faz o presidente da vossa equipa parecer surpreendido com algo — mas sem que ele saiba que é a tarefa"
+- "Faz o presidente da vossa equipa parecer surpreendido com algo - mas sem que ele saiba que é a tarefa"
 - "Constrói uma torre de 1 metro com 6 objectos, sem tocar em nenhum"
 - "Faz aparecer o número 7 sem escrevê-lo em lado nenhum"
 - "Traz-me o melhor sorriso que conseguires arrancar a um estranho"
@@ -1761,13 +1719,13 @@ Estilo baseado no show inglês *Taskmaster*, adaptado para PME PT.
 | Cerimónia final | 30 min | Reveal ranking + troféu | Vibra ou lamenta |
 | Debrief opcional | 20 min | Facilita: o que aprenderam? | Reflecte |
 
-## Facilitador — checklist
+## Facilitador - checklist
 - [ ] Preparar 10-12 tarefas em envelopes (algumas de reserva)
 - [ ] Ter autoridade + sentido de humor no acto de julgar
 - [ ] Câmara/telemóvel para gravar momentos-chave
 - [ ] Placar de pontuação visível
 - [ ] Ter troféu preparado
-- [ ] Não tomar tudo a sério — o humor é 60% do valor
+- [ ] Não tomar tudo a sério - o humor é 60% do valor
 
 ## Brief para o cliente
 - **O que vive:** "Vão passar meia manhã a ser criativos com regras absurdas. Vão descobrir quem, na equipa, tem cabeça lateral, quem quebra regras com inteligência, e quem faz rir. O ambiente vai ficar completamente diferente do escritório."
@@ -1776,7 +1734,7 @@ Estilo baseado no show inglês *Taskmaster*, adaptado para PME PT.
 
 ## Follow-up
 - Vídeo montado 90-s com os melhores momentos (viral potencial interno)
-- Foto "hall of fame" — melhor tarefa executada
+- Foto "hall of fame" - melhor tarefa executada
 - Certificado "Backpackers Trials Champion" para equipa vencedora
 
 ## Riscos & mitigação
@@ -1799,13 +1757,13 @@ Estilo baseado no show inglês *Taskmaster*, adaptado para PME PT.
 Preço-alvo: **~50-55€/pax**. Ver \`custos.md\`.
 
 ## Caso de referência
-**Imóveis+, Julho 2024** — 22 pax em 4 equipas de 5-6. Formato meio-dia. Feedback positivo do RH. Foi este evento que criou a relação.
+**Imóveis+, Julho 2024** - 22 pax em 4 equipas de 5-6. Formato meio-dia. Feedback positivo do RH. Foi este evento que criou a relação.
 `,
   },
   {
     code: `wild-07-backpackers-impact`,
     name: `💚 Backpackers Impact`,
-    tagline: `Meia manhã de voluntariado real com ONG local. A equipa larga o crachá e faz algo que fica no bairro.`,
+    tagline: `Meio-dia de voluntariado real, com resultado que fica. Em Outubro 2026 este formato passou a englobar duas variantes: **ambiental** (ex-Mission Green, limpeza + plantação) e **social** (ajuda directa a ONG local).`,
     family: "wild",
     durationLabel: `meio-dia (3-4h)`,
     paxMin: 10,
@@ -1814,104 +1772,132 @@ Preço-alvo: **~50-55€/pax**. Ver \`custos.md\`.
     pricePerPaxMax: 40,
     priceTargetMin: 35,
     priceTargetMax: 40,
-    targetAudience: `empresas com forte comunicação de propósito, retalho, seguros, ESG-driven`,
+    targetAudience: `empresas com comunicação de propósito, retalho, seguros, ESG-driven, empresas que precisam relatório de sustentabilidade`,
     sortOrder: 7,
     body: `# 💚 Backpackers Impact
-> Meia manhã de voluntariado real com ONG local. A equipa larga o crachá e faz algo que fica no bairro.
+> Meio-dia de voluntariado real, com resultado que fica. Em Outubro 2026 este formato passou a englobar duas variantes: **ambiental** (ex-Mission Green, limpeza + plantação) e **social** (ajuda directa a ONG local).
 
 **Família:** 🌿 Wild (ESG)
 **Duração:** meio-dia (3-4h)
-**Participantes:** 10–50 (a partir de 25, dois facilitadores)
-**Local:** parceiro social local (ONG, escola, lar, banco alimentar)
+**Participantes:** 10-50 (a partir de 25, dois facilitadores)
+**Local:** depende da variante (trilho / mata / linha de água para ambiental; parceiro social local para social)
 **Estação:** todo o ano
-**Público-alvo:** empresas com forte comunicação de propósito, retalho, seguros, ESG-driven
-
-**Novidade 2026 — não estava no catálogo original.** Diferente de Mission Green (natureza): aqui é ajuda social directa.
+**Público-alvo:** empresas com comunicação de propósito, retalho, seguros, ESG-driven, empresas que precisam relatório de sustentabilidade
 
 ## Objectivo pedagógico
-Empatia + coesão + sentido de propósito. Extremamente valioso para empresas que estão a "reconstruir cultura pós-COVID".
+Empatia + coesão + sentido de propósito. Extremamente valioso para empresas que estão a "reconstruir cultura pós-COVID", a preparar relatório ESG, ou a candidatar-se a selos de responsabilidade social.
 
-## O que a equipa vive
-Não vão a um passeio de solidariedade. Vão trabalhar numa causa concreta com pessoas concretas. Pode ser:
+## Duas variantes
+
+### Variante A — Ambiental (ex-Mission Green)
+Trabalho de campo no terreno: limpeza de trilho ou linha de água, plantação de árvores autóctones em zona ardida, remoção de invasoras (acácia, cana). Requer parceria com Junta de Freguesia / ICNF / associação ambiental.
+
+### Variante B — Social
+Trabalho directo com ONG local. Pode ser:
 - Recuperar espaço de uma associação (pintar, reparar)
 - Servir refeições num centro social
 - Organizar armazém de banco alimentar
 - Dar formação numa escola (usando skills profissionais da equipa)
 - Acompanhar visita cultural a lar de idosos
 
+O cliente escolhe a variante no diagnóstico inicial. Preço, duração e fluxo são iguais.
+
+## O que a equipa vive
+Não vão a um passeio de solidariedade. Vão trabalhar numa causa concreta com pessoas ou terreno concretos. É a antítese do "team building simbólico".
+
 ## Equipamento necessário
 
-Depende do parceiro. Genérico:
+### Variante A (ambiental)
+| Item | Quantidade | Reutilizável |
+|---|---:|---|
+| Luvas de trabalho + sacos resistentes | 1 por pax | Consumível |
+| Enxadas / picaretas / ancinhos | 1 por 2 pax | ✅ (parceria) |
+| Mudas (árvores autóctones) | Conforme plano | Consumível |
+| Kit primeiros socorros | 1 total | ✅ |
+| Merch simbólico (t-shirt "Impact 2026") | 1 por pax | Consumível |
 
+### Variante B (social)
 | Item | Quantidade | Reutilizável |
 |---|---:|---|
 | Luvas + máscaras + delantais | 1 por pax | Consumível |
 | Ferramenta específica (pincéis, panelas, arrumação) | Kit conforme causa | Reutilizável parcial |
 | Certificados de voluntariado | 1 por pax | Consumível |
-| Merch simbólico (t-shirt "Backpackers Impact 2026") | 1 por pax | Consumível |
+| Merch simbólico (t-shirt "Impact 2026") | 1 por pax | Consumível |
 
-**Custo material** ≈ 40€ + doação da empresa (empresa paga ~500-2000€ à ONG)
+**Custo material** ≈ 40€ + doação da empresa (empresa paga ~500-2000€ à ONG ou compra as mudas).
 
-## Fluxo
+## Fluxo (comum às duas variantes)
 
 | Fase | Tempo | Facilitador | Equipa |
 |---|---|---|---|
-| Recepção pelo parceiro social | 20 min | Facilita apresentações | Escuta a história do parceiro |
+| Recepção pelo parceiro | 20 min | Facilita apresentações | Escuta a história |
 | Contextualização | 20 min | Assegura que ninguém está "só para foto" | Compreende impacto |
 | Trabalho concreto | 2h | Coordena tarefas | Executa em equipa |
-| Momento partilha | 30 min | Facilita conversa com beneficiários | Ouve histórias |
+| Momento partilha | 30 min | Facilita conversa com beneficiários / técnicos | Ouve histórias |
 | Certificados + agradecimento | 15 min | Fecho formal | Recebe |
 | Debrief interno curto | 15 min | Facilita: "o que levas?" | Reflecte |
 
-## Facilitador — checklist
-- [ ] Confirmar parceiro social 6 semanas antes (não improvisar)
+## Facilitador - checklist
+- [ ] Confirmar parceiro 6 semanas antes (não improvisar)
 - [ ] Visita prévia ao terreno (2 semanas antes)
-- [ ] Alinhar expectativas — trabalho REAL, não teatro
-- [ ] Preparar contexto histórico do parceiro social (a equipa deve saber com quem trabalha)
+- [ ] Alinhar expectativas: trabalho REAL, não teatro
+- [ ] Preparar contexto histórico do parceiro (a equipa deve saber com quem trabalha)
 - [ ] Ter fotógrafo profissional (foto = comunicação ESG)
 - [ ] Certificado individual pronto
 - [ ] Convite ao parceiro para falar 5 min sobre a causa
+- [ ] Variante A: confirmar autorizações ICNF/Junta e ter mudas certificadas
+- [ ] Variante B: alinhar o que a ONG realmente precisa (não impor)
 
 ## Brief para o cliente
-- **O que vive:** "Vão sair do escritório e trabalhar meia manhã por outra pessoa. Não é passeio, não é entretenimento. É trabalho real. É por isso que muda."
+- **O que vive:** "Vão sair do escritório e trabalhar meio-dia por outra causa. Não é passeio, não é entretenimento. É trabalho real. É por isso que muda."
 - **O que traz:** roupa velha, calçado prático, disposição para se sujar
-- **O que levam:** certificado + foto + reportagem para comunicação ESG + relação a longo prazo com um parceiro social
+- **O que levam:** certificado + foto + reportagem para comunicação ESG + relação a longo prazo com um parceiro
 
 ## Follow-up
-- Reportagem (2 pág) sobre o dia + impacto quantificado
+- Reportagem (2 pág) sobre o dia + impacto quantificado (kg de lixo, m² recuperados, mudas plantadas, refeições servidas, etc.)
 - 20-30 fotos profissionais editadas
 - Vídeo 60-s "impact story"
 - Certificados individuais em PDF alta resolução
-- **Programa anual sugerido** — a empresa mantém 4 dias/ano de Impact com o mesmo parceiro (upsell recorrente)
+- **Programa anual sugerido:** a empresa mantém 4 dias/ano de Impact com o mesmo parceiro (upsell recorrente)
 
 ## Riscos & mitigação
 
 | Risco | Mitigação |
 |---|---|
-| Parceiro social não preparado | Visita prévia + briefing conjunto |
+| Parceiro não preparado | Visita prévia + briefing conjunto |
 | Equipa "só quer selfie" | Facilitador enquadra logo no início |
 | Trabalho não é dignificante | Curadoria de causas + evitar "chuva de generosidade" superficial |
 | Empresa quer só "acto de RP" | Recusar contrato se claro que não é honesto |
+| Variante ambiental sem autorização | Só executar com autorização formal ICNF/Junta em papel |
 
 ## Parceiros a cultivar
 
-| Tipo | Parceiro alvo | Nota |
-|---|---|---|
-| Banco alimentar | Banco Alimentar contra a Fome Leiria | Voluntariado logístico frequente |
-| Educação | Escola EB1 rural, projecto ler+ | Formação usando skills da empresa |
-| Sénior | Lar Nª Sra Fátima, Santa Casa Leiria | Acompanhamento, actividades culturais |
-| Ambiental | Cáritas Leiria + terrenos degradados | Mistura com Mission Green |
-| Refugiados | JRS Portugal (delegação Centro) | Tema global de forte comunicação |
+### Variante A (ambiental)
+| Parceiro alvo | Nota |
+|---|---|
+| ICNF regional | Necessário para plantações em terrenos públicos |
+| Juntas de freguesia Serra de Aire | Limpeza de trilhos, plantações pós-fogo |
+| Associação Portuguesa de Educação Ambiental | Roteiros ambientais + certificados |
+| GEOTA / Quercus núcleo Centro | Projectos de conservação |
+
+### Variante B (social)
+| Parceiro alvo | Nota |
+|---|---|
+| Banco Alimentar contra a Fome Leiria | Voluntariado logístico frequente |
+| Escola EB1 rural, projecto ler+ | Formação usando skills da empresa |
+| Lar Nª Sra Fátima, Santa Casa Leiria | Acompanhamento, actividades culturais |
+| Cáritas Leiria | Distribuição alimentar + espaços |
+| JRS Portugal (delegação Centro) | Tema global de forte comunicação |
 
 ## Adaptações
 
-- **Pequenos grupos (10):** foco em causa mais íntima (lar, escola)
+- **Pequenos grupos (10):** foco em causa mais íntima (lar, escola, 1 troço de trilho)
 - **Grandes grupos (50):** dividir em 3-4 causas paralelas, retorno colectivo
-- **Empresa quer "medir impacto"** — parceria com métricas quantificadas (kg de alimento, m² pintados, nº de pessoas apoiadas)
+- **Empresa quer "medir impacto":** parceria com métricas quantificadas
 - **Empresa distribuída:** 3 cidades PT em simultâneo com 3 parceiros locais
 
 ## Notas de custos
-Preço-alvo: **~35-40€/pax**. A empresa cobre a doação separadamente (fiscalmente vantajoso para ela).
+Preço-alvo: **~35-40€/pax**. A empresa cobre a doação/materiais separadamente (fiscalmente vantajoso para ela).
 `,
   },
 ];
