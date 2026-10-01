@@ -14,6 +14,7 @@ export * from "./webhooks";
 export * from "./oauth";
 export * from "./ai";
 export * from "./catalog";
+export * from "./synergy-quotes";
 export * from "./trail";
 export * from "./cairn";
 export * from "./blog";

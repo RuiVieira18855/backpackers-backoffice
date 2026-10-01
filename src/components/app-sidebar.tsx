@@ -26,6 +26,7 @@ import {
   Users,
   UserPlus,
   Wallet,
+  Inbox,
   Webhook,
   Workflow,
 } from "lucide-react";
@@ -136,6 +137,9 @@ export async function AppSidebar({ variant = "desktop" }: Props) {
             </SidebarLink>
             <SidebarLink href="/crm/pipeline" icon={LayoutGrid}>
               {t("pipeline")}
+            </SidebarLink>
+            <SidebarLink href="/crm/synergy-quotes" icon={Inbox}>
+              Pedidos Synergy
             </SidebarLink>
           </SidebarGroup>
         </>
