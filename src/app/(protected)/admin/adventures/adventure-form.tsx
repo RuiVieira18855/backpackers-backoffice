@@ -31,6 +31,7 @@ export type AdventureFormValues = {
   distance: string;
   difficulty: string;
   price: string;
+  originalPrice: string;
   maxParticipants: string;
   coverImage: string | null;
   images: string[];
@@ -326,7 +327,21 @@ export function AdventureForm({ event }: { event?: AdventureFormValues }) {
                 defaultValue={event?.price ?? "0"}
                 placeholder="15"
               />
-              <p className="text-xs text-muted-foreground">0 = grátis</p>
+              <p className="text-xs text-muted-foreground">0 = gratuito</p>
+            </div>
+            <div className="grid gap-2">
+              <Label htmlFor="originalPrice">Preço riscado (€)</Label>
+              <Input
+                id="originalPrice"
+                name="originalPrice"
+                inputMode="numeric"
+                defaultValue={event?.originalPrice ?? ""}
+                placeholder=""
+              />
+              <p className="text-xs text-muted-foreground">
+                Opcional. Se preenchido e maior que o preço, aparece riscado ao
+                lado (ex.: 25€ riscado + Gratuito na edição de Natal).
+              </p>
             </div>
             <div className="grid gap-2">
               <Label htmlFor="maxParticipants">Vagas</Label>

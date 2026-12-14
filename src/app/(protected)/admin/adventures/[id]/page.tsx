@@ -55,6 +55,7 @@ export default async function EditAdventurePage({ params }: Props) {
           distance: event.distance ?? "",
           difficulty: event.difficulty === null ? "" : String(event.difficulty),
           price: String(event.price),
+          originalPrice: event.originalPrice === null ? "" : String(event.originalPrice),
           maxParticipants: String(event.maxParticipants),
           coverImage: event.coverImage,
           images: event.images,

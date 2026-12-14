@@ -62,6 +62,7 @@ export const siteEvents = pgTable(
     distance: text("distance"),
     difficulty: smallint("difficulty"),
     price: integer("price").notNull().default(0),
+    originalPrice: integer("original_price"),
     maxParticipants: integer("max_participants").notNull().default(0),
 
     coverImage: text("cover_image"),
